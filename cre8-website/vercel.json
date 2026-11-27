@@ -3,7 +3,11 @@
     { "source": "/tiktok", "destination": "/tiktok.html" },
     { "source": "/tiktok/", "destination": "/tiktok.html" },
     { "source": "/tiktok-signs", "destination": "/tiktok-signs.html" },
-    { "source": "/tiktok-signs/", "destination": "/tiktok-signs.html" }
+    { "source": "/tiktok-signs/", "destination": "/tiktok-signs.html" },
+    { "source": "/instagram", "destination": "/instagram.html" },
+    { "source": "/instagram/", "destination": "/instagram.html" },
+    { "source": "/facebook", "destination": "/facebook.html" },
+    { "source": "/facebook/", "destination": "/facebook.html" }
   ],
   "headers": [
     {

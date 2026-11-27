@@ -176,10 +176,10 @@ function renderChrome(){
     document.body.insertAdjacentHTML('afterbegin', contestBannerHTML());
   }
 
-  // The Christmas page itself and the TikTok bio pages (/tiktok, /tiktok-signs,
-  // with or without .html or a trailing slash) skip the banner.
+  // The Christmas page itself and the social bio pages (/tiktok, /tiktok-signs,
+  // /instagram, /facebook, with or without .html or a trailing slash) skip it.
   const barePath = path.length > 1 ? path.replace(/\/+$/, '') : path;
-  const onXmasSkipPage = path === XMAS.page || /^\/tiktok(-signs)?(\.html)?$/.test(barePath);
+  const onXmasSkipPage = path === XMAS.page || /^\/(tiktok|tiktok-signs|instagram|facebook)(\.html)?$/.test(barePath);
   if (xmasIsOpen() && !onXmasSkipPage && !xmasBannerDismissed()) {
     document.body.insertAdjacentHTML('afterbegin', xmasBannerHTML());
   }
