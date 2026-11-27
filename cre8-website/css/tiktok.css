@@ -5,7 +5,7 @@
    ============================================================ */
 .ttPage{max-width:480px; margin:0 auto; padding:28px 20px 56px; text-align:center;}
 .ttLogo{display:inline-block; margin:0 auto 14px;}
-.ttLogo img{height:84px; width:auto; margin:0 auto;}
+.ttLogo img{height:116px; width:auto; margin:0 auto;}
 .ttTag{
   margin:0 0 26px; font-size:14px; line-height:1.6; font-style:italic;
   color:var(--silver);
