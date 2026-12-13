@@ -338,6 +338,7 @@ SITE_ANCHOR = '<script defer src="/_vercel/insights/script.js"></script>'
 FOOTER_LINKS = [
     ("/about.html", "About Us"),
     ("/contact.html", "Contact Us"),
+    ("https://wethecre8ersllc.etsy.com", "Etsy Shop"),
     ("/shipping-returns.html", "Shipping &amp; Returns"),
     ("/privacy-policy.html", "Privacy Policy"),
     ("/terms.html", "Terms of Service"),

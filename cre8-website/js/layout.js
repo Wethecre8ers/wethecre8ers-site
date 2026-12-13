@@ -210,6 +210,7 @@ function renderChrome(){
           <li><a href="/about.html">About Us</a></li>
           <li><a href="${to('process')}">Our Process</a></li>
           <li><a href="/contact.html">Contact Us</a></li>
+          <li><a href="https://wethecre8ersllc.etsy.com" target="_blank" rel="noopener noreferrer">Etsy Shop</a></li>
         </ul>
       </div>
       <div>
