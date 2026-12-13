@@ -227,6 +227,17 @@ function renderChrome(){
         </ul>
       </div>
     </div>
+    <ul class="footPay" aria-label="Payment methods we accept">
+      <li><svg viewBox="0 0 54 34" role="img" aria-label="Visa"><rect width="54" height="34" rx="4" fill="#fff"/><text x="27" y="22" text-anchor="middle" font-family="Helvetica,Arial,sans-serif" font-weight="700" font-size="15" fill="#1A1F71" font-style="italic">VISA</text></svg></li>
+      <li><svg viewBox="0 0 54 34" role="img" aria-label="Mastercard"><rect width="54" height="34" rx="4" fill="#fff"/><circle cx="21" cy="17" r="10" fill="#EB001B"/><circle cx="33" cy="17" r="10" fill="#F79E1B"/><path d="M27 9a10 10 0 0 1 0 16a10 10 0 0 1 0-16z" fill="#FF5F00"/></svg></li>
+      <li><svg viewBox="0 0 54 34" role="img" aria-label="American Express"><rect width="54" height="34" rx="4" fill="#fff"/><rect x="3" y="3" width="48" height="28" rx="3" fill="#2E77BC"/><text x="27" y="21" text-anchor="middle" font-family="Helvetica,Arial,sans-serif" font-weight="700" font-size="12" fill="#fff" >AMEX</text></svg></li>
+      <li><svg viewBox="0 0 54 34" role="img" aria-label="Discover"><rect width="54" height="34" rx="4" fill="#fff"/><text x="27" y="18" text-anchor="middle" font-family="Helvetica,Arial,sans-serif" font-weight="700" font-size="8.6" fill="#111" >DISCOVER</text><path d="M12 27h30" stroke="#F76B1C" stroke-width="3" stroke-linecap="round"/></svg></li>
+      <li><svg viewBox="0 0 54 34" role="img" aria-label="Apple Pay"><rect width="54" height="34" rx="4" fill="#fff"/><text x="27" y="21" text-anchor="middle" font-family="Helvetica,Arial,sans-serif" font-weight="700" font-size="9.6" fill="#000" >Apple Pay</text></svg></li>
+      <li><svg viewBox="0 0 54 34" role="img" aria-label="Google Pay"><rect width="54" height="34" rx="4" fill="#fff"/><text x="27" y="21" text-anchor="middle" font-family="Helvetica,Arial,sans-serif" font-weight="700" font-size="13" fill="#3C4043" ><tspan fill="#4285F4">G</tspan> Pay</text></svg></li>
+      <li><svg viewBox="0 0 54 34" role="img" aria-label="Cash App Pay"><rect width="54" height="34" rx="4" fill="#fff"/><rect x="3" y="3" width="48" height="28" rx="3" fill="#00D64F"/><text x="27" y="21" text-anchor="middle" font-family="Helvetica,Arial,sans-serif" font-weight="700" font-size="9.2" fill="#fff" >Cash App</text></svg></li>
+      <li><svg viewBox="0 0 54 34" role="img" aria-label="Amazon Pay"><rect width="54" height="34" rx="4" fill="#fff"/><text x="27" y="18" text-anchor="middle" font-family="Helvetica,Arial,sans-serif" font-weight="700" font-size="8.2" fill="#232F3E" >amazon pay</text><path d="M13 23q14 7 28 0" fill="none" stroke="#FF9900" stroke-width="2" stroke-linecap="round"/></svg></li>
+      <li><svg viewBox="0 0 54 34" role="img" aria-label="Link"><rect width="54" height="34" rx="4" fill="#fff"/><rect x="3" y="3" width="48" height="28" rx="3" fill="#00D66F"/><text x="27" y="22" text-anchor="middle" font-family="Helvetica,Arial,sans-serif" font-weight="700" font-size="14" fill="#011E0F" >link</text></svg></li>
+    </ul>
     <div class="footBottom">
       <span>&copy; 2026 WeTheCre8ers. All rights reserved.</span>
       <span>Envision &nbsp;&middot;&nbsp; Design &nbsp;&middot;&nbsp; Produce</span>
