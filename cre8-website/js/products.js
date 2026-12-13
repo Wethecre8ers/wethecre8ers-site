@@ -290,6 +290,19 @@ const PRODUCTS = [
     specs:[['Height','4.00 inches'],['Width','2.54 inches'],['Depth','1.58 inches'],['Material','PLA'],['Stands','On its own, no base needed']]
   },
   {
+    id:'christmastree-01', category:'Christmas', name:'Frosted Tabletop Christmas Tree',
+    slug:'frosted-tabletop-christmas-tree', seoTitle:'Frosted Tabletop Christmas Tree, 3D Printed | WeTheCre8ers',
+    seoDesc:'A 3D printed tabletop Christmas tree with frosted green branches on a gold base. 5 inches tall, made to order by Cre8 in the USA.',
+    price:9.99, desc:'A 3D printed tabletop Christmas tree with frosted green branches on a gold base. 5 inches tall.',
+    icon:'ornament', images:['/images/products/christmastree-1.jpg','/images/products/christmastree-2.jpg','/images/products/christmastree-movie.mp4'], asIs:true, materials:[], colors:[], featured:2.5,
+    details:[
+      'The Frosted Tabletop Christmas Tree is a small 3D printed Christmas tree with bushy green branches, frosted tips, and a round gold base. It is 5 inches tall, including the base, and 3.5 inches wide.',
+      'The whole tree is 3D printed, including the base. It ships as shown, with no color options to choose.',
+      'Every tree is made to order in the USA. Fine loose strands and slight variation in the branches are a normal part of a printed tree.'
+    ],
+    specs:[['Height','5 inches, including the base'],['Width','3.5 inches'],['Colors','Green with frosted tips, gold base']]
+  },
+  {
     id:'christmascookiecutters-01', category:'Christmas', name:'Christmas Cookie Cutters',
     slug:'christmas-cookie-cutters', seoTitle:'Christmas Cookie Cutters, 6-Piece 3D Printed Set | WeTheCre8ers',
     seoDesc:'A set of six 3D printed Christmas cookie cutters: snowman, gingerbread man, reindeer, snowflake, tree, and bell. Choose your color. Made to order in the USA.',
