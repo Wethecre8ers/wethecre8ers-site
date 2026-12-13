@@ -303,6 +303,21 @@ const PRODUCTS = [
     specs:[['Height','5 inches, including the base'],['Width','3.5 inches'],['Colors','Green with frosted tips, gold base']]
   },
   {
+    id:'curlytoptree-01', category:'Christmas', name:'Whimsical Curly-Top Christmas Tree',
+    slug:'whimsical-curly-top-christmas-tree', seoTitle:'Whimsical Curly-Top Christmas Tree, 3D Printed | WeTheCre8ers',
+    seoDesc:'A 9-inch 3D printed tabletop Christmas tree with a curly top, a brown pot, and an ornament in the color you choose. Made to order in the USA.',
+    price:14.99, desc:'A 3D printed tabletop Christmas tree with a curly top, a brown pot, and one hanging ornament in the color you choose. 9 inches tall.',
+    icon:'ornament', images:['/images/products/curlytoptree-1.jpg','/images/products/curlytoptree-2.jpg','/images/products/curlytoptree-movie.mp4'], asIs:true, materials:[], colors:[], featured:2.75,
+    wordColors:['Red','Black','Orange','Brown','Blue','Green','White','Legacy Gold'], wordColorLabel:'Ornament Color', wordColorPrefix:'Ornament: ',
+    details:[
+      'The Whimsical Curly-Top Christmas Tree is a 3D printed tree with layered green branches that curl over at the top to hold a single round ornament. It sits in a brown pot. It is 9 inches tall, including the pot, and 3.5 inches wide.',
+      'The tree, pot, and ornament are 3D printed. The ornament hangs from a small metal connector.',
+      'You choose the ornament color: red, black, orange, brown, blue, green, white, or Legacy Gold. The tree and pot come as shown. Our photos show a red ornament.',
+      'Every tree is made to order in the USA. Layer lines and slight color variation are a normal part of a printed tree.'
+    ],
+    specs:[['Height','9 inches, including the pot'],['Width','3.5 inches'],['Ornament','One, in your choice of 8 colors'],['Tree and pot','Green tree, brown pot']]
+  },
+  {
     id:'christmascookiecutters-01', category:'Christmas', name:'Christmas Cookie Cutters',
     slug:'christmas-cookie-cutters', seoTitle:'Christmas Cookie Cutters, 6-Piece 3D Printed Set | WeTheCre8ers',
     seoDesc:'A set of six 3D printed Christmas cookie cutters: snowman, gingerbread man, reindeer, snowflake, tree, and bell. Choose your color. Made to order in the USA.',
@@ -676,7 +691,7 @@ function quickAdd(id){
   const material = p.asIs ? 'As-is' : p.materials[0];
   let color;
   if (p.wordColors) {
-    color = p.wordColors[0];
+    color = (p.wordColorPrefix || '') + p.wordColors[0];
   } else if (p.asIs) {
     color = 'As-is';
   } else if (p.colorSlots && p.colorSlots > 1) {
@@ -724,9 +739,9 @@ function productPurchaseHTML(p){
   const selStyle = 'width:100%;background:var(--charcoal-2);border:1px solid rgba(183,185,188,.25);color:var(--ivory);padding:11px 12px;border-radius:var(--radius);font-family:var(--sans);font-size:13.5px;';
   const wordColorHtml = p.wordColors ? `
     <div class="optGroup">
-      <label>Word Color</label>
+      <label>${p.wordColorLabel || 'Word Color'}</label>
       <select id="wordColorChoice" style="${selStyle}">
-        ${p.wordColors.map(c=>`<option value="${c}">${c}</option>`).join('')}
+        ${p.wordColors.map(c=>`<option value="${p.wordColorPrefix || ''}${c}">${c}</option>`).join('')}
       </select>
     </div>
   ` : '';

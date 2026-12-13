@@ -223,6 +223,14 @@
       <image:title>Frosted Tabletop Christmas Tree</image:title>
     </image:image>
     <image:image>
+      <image:loc>https://www.wethecre8ers.com/images/products/curlytoptree-1.jpg</image:loc>
+      <image:title>Whimsical Curly-Top Christmas Tree</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.wethecre8ers.com/images/products/curlytoptree-2.jpg</image:loc>
+      <image:title>Whimsical Curly-Top Christmas Tree</image:title>
+    </image:image>
+    <image:image>
       <image:loc>https://www.wethecre8ers.com/images/products/christmascookiecutters-1.jpg</image:loc>
       <image:title>Christmas Cookie Cutters</image:title>
     </image:image>
@@ -290,6 +298,14 @@
     <image:image>
       <image:loc>https://www.wethecre8ers.com/images/products/christmastree-2.jpg</image:loc>
       <image:title>Frosted Tabletop Christmas Tree</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.wethecre8ers.com/images/products/curlytoptree-1.jpg</image:loc>
+      <image:title>Whimsical Curly-Top Christmas Tree</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.wethecre8ers.com/images/products/curlytoptree-2.jpg</image:loc>
+      <image:title>Whimsical Curly-Top Christmas Tree</image:title>
     </image:image>
     <image:image>
       <image:loc>https://www.wethecre8ers.com/images/products/christmascookiecutters-1.jpg</image:loc>
@@ -947,6 +963,19 @@
     <image:image>
       <image:loc>https://www.wethecre8ers.com/images/products/christmastree-2.jpg</image:loc>
       <image:title>Frosted Tabletop Christmas Tree</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://www.wethecre8ers.com/products/whimsical-curly-top-christmas-tree.html</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <image:image>
+      <image:loc>https://www.wethecre8ers.com/images/products/curlytoptree-1.jpg</image:loc>
+      <image:title>Whimsical Curly-Top Christmas Tree</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.wethecre8ers.com/images/products/curlytoptree-2.jpg</image:loc>
+      <image:title>Whimsical Curly-Top Christmas Tree</image:title>
     </image:image>
   </url>
   <url>
