@@ -318,6 +318,24 @@ const PRODUCTS = [
     specs:[['Height','9 inches, including the pot'],['Width','3.5 inches'],['Ornament','One, in your choice of 8 colors'],['Tree and pot','Green tree, brown pot']]
   },
   {
+    id:'petstatue-01', category:'Personalized', name:'Personalized Pet Statue',
+    slug:'personalized-pet-statue', seoTitle:'Personalized Pet Statue From Your Photo | WeTheCre8ers',
+    seoDesc:'A 3D printed statue or ornament of your own pet, made from your photo and touched up by hand with paint. Made to order in the USA.',
+    price:19.99, desc:'A 3D printed statue or ornament of your own pet, made from your photo and touched up by hand with paint. Roughly 3 x 3 inches. Made to order: after checkout, email your pet\'s photo to support@wethecre8ers.com with your order confirmation.',
+    icon:'frog', images:['/images/products/petstatue-1.jpg','/images/products/petstatue-4.jpg','/images/products/petstatue-movie.mp4','/images/products/petstatue-2.jpg','/images/products/petstatue-3.jpg'], asIs:true, needsPhoto:true, materials:[], colors:[], featured:2.9,
+    wordColors:['Statue','Statue with Santa hat','Ornament','Ornament with Santa hat'], wordColorLabel:'Style', wordColorPrefix:'Style: ', noXmasPromise:true,
+    madeToOrderNote:'after checkout, email your pet\'s photo to support@wethecre8ers.com along with your order confirmation so we can get started. Clear photos from more than one angle help.',
+    details:[
+      'The Personalized Pet Statue is a 3D printed figure of your own pet, made from a photo you send us. Any pet is welcome. Each statue is roughly 3 x 3 inches. Want it bigger? Email support@wethecre8ers.com before you order and we will quote a larger size.',
+      'Each statue is 3D printed and then touched up by hand with paint. The price is for one statue of one pet, so for two pets, order two.',
+      'Choose a statue to set on a shelf or an ornament to hang on your tree. Either one can have a Santa hat added.',
+      'After checkout, email your pet\'s photo to support@wethecre8ers.com along with your order confirmation so we can get started. Clear photos from more than one angle help.',
+      'Our pictures show statues of two dogs, Tink and Tuck, Tink as an ornament on a tree, and photos of the real dogs. Details are finished by hand, so a statue is a likeness rather than an exact copy.',
+      'Every statue is made to order in the USA. Personalized items are final sale unless they arrive damaged or incorrect.'
+    ],
+    specs:[['Size','Roughly 3 x 3 inches; larger by request'],['Finish','3D printed, touched up by hand with paint'],['Pets','Any pet'],['Styles','Statue or ornament'],['Santa hat','Optional'],['Ordering','Email your photo after checkout']]
+  },
+  {
     id:'christmascookiecutters-01', category:'Christmas', name:'Christmas Cookie Cutters',
     slug:'christmas-cookie-cutters', seoTitle:'Christmas Cookie Cutters, 6-Piece 3D Printed Set | WeTheCre8ers',
     seoDesc:'A set of six 3D printed Christmas cookie cutters: snowman, gingerbread man, reindeer, snowflake, tree, and bell. Choose your color. Made to order in the USA.',
@@ -734,7 +752,7 @@ function productPurchaseHTML(p){
     </div>
   `;
   const madeToOrderNote = p.needsPhoto
-    ? `<div class="noteBox" style="margin-top:18px;margin-bottom:0;border-color:rgba(200,149,61,.5);"><b style="color:var(--gold);">Made to order:</b> ${p.madeToOrderNote || 'after checkout, email your photo to support@wethecre8ers.com along with your order confirmation so we can get started.'}</div>`
+    ? `<div class="noteBox" style="margin-top:18px;margin-bottom:0;border-color:rgba(200,149,61,.5);"><b style="color:var(--gold);">Made to order:</b> ${p.madeToOrderNote || 'after checkout, email your photo to support@wethecre8ers.com along with your order confirmation so we can get started.'}${p.noXmasPromise && Date.now() < Date.parse('2026-12-26T05:00:00Z') ? ' Custom statues cannot be promised by Christmas.' : ''}</div>`
     : '';
   const selStyle = 'width:100%;background:var(--charcoal-2);border:1px solid rgba(183,185,188,.25);color:var(--ivory);padding:11px 12px;border-radius:var(--radius);font-family:var(--sans);font-size:13.5px;';
   const wordColorHtml = p.wordColors ? `

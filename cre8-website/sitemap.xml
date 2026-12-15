@@ -231,6 +231,22 @@
       <image:title>Whimsical Curly-Top Christmas Tree</image:title>
     </image:image>
     <image:image>
+      <image:loc>https://www.wethecre8ers.com/images/products/petstatue-1.jpg</image:loc>
+      <image:title>Personalized Pet Statue</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.wethecre8ers.com/images/products/petstatue-4.jpg</image:loc>
+      <image:title>Personalized Pet Statue</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.wethecre8ers.com/images/products/petstatue-2.jpg</image:loc>
+      <image:title>Personalized Pet Statue</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.wethecre8ers.com/images/products/petstatue-3.jpg</image:loc>
+      <image:title>Personalized Pet Statue</image:title>
+    </image:image>
+    <image:image>
       <image:loc>https://www.wethecre8ers.com/images/products/christmascookiecutters-1.jpg</image:loc>
       <image:title>Christmas Cookie Cutters</image:title>
     </image:image>
@@ -556,6 +572,22 @@
     <image:image>
       <image:loc>https://www.wethecre8ers.com/images/products/photolightbox-6.jpg</image:loc>
       <image:title>Customized Photo Light Box</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.wethecre8ers.com/images/products/petstatue-1.jpg</image:loc>
+      <image:title>Personalized Pet Statue</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.wethecre8ers.com/images/products/petstatue-4.jpg</image:loc>
+      <image:title>Personalized Pet Statue</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.wethecre8ers.com/images/products/petstatue-2.jpg</image:loc>
+      <image:title>Personalized Pet Statue</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.wethecre8ers.com/images/products/petstatue-3.jpg</image:loc>
+      <image:title>Personalized Pet Statue</image:title>
     </image:image>
   </url>
   <url>
@@ -976,6 +1008,27 @@
     <image:image>
       <image:loc>https://www.wethecre8ers.com/images/products/curlytoptree-2.jpg</image:loc>
       <image:title>Whimsical Curly-Top Christmas Tree</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://www.wethecre8ers.com/products/personalized-pet-statue.html</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <image:image>
+      <image:loc>https://www.wethecre8ers.com/images/products/petstatue-1.jpg</image:loc>
+      <image:title>Personalized Pet Statue</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.wethecre8ers.com/images/products/petstatue-4.jpg</image:loc>
+      <image:title>Personalized Pet Statue</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.wethecre8ers.com/images/products/petstatue-2.jpg</image:loc>
+      <image:title>Personalized Pet Statue</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.wethecre8ers.com/images/products/petstatue-3.jpg</image:loc>
+      <image:title>Personalized Pet Statue</image:title>
     </image:image>
   </url>
   <url>

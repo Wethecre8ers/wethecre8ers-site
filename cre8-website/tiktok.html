@@ -42,6 +42,7 @@
       <a href="/products/christmas-frog.html">Christmas Frog</a>,
       <a href="/products/frosted-tabletop-christmas-tree.html">Frosted Tabletop Christmas Tree</a>,
       <a href="/products/whimsical-curly-top-christmas-tree.html">Whimsical Curly-Top Christmas Tree</a>,
+      <a href="/products/personalized-pet-statue.html">Personalized Pet Statue</a>,
       <a href="/products/christmas-cookie-cutters.html">Christmas Cookie Cutters</a>,
       <a href="/products/christmas-imprintable-cookie-cutters.html">Christmas Imprintable Cookie Cutters</a>,
       <a href="/products/protein-cup.html">Protein Cup</a>.</p>
@@ -69,7 +70,7 @@
 renderChrome();
 (function renderTikTokProducts(){
   // Looked up by id from the catalog, in this order; prices come from products.js.
-  const ids = ['christmasfrog-01', 'christmastree-01', 'curlytoptree-01', 'christmascookiecutters-01', 'christmasimprintcutters-01', 'proteincup-01'];
+  const ids = ['christmasfrog-01', 'christmastree-01', 'curlytoptree-01', 'petstatue-01', 'christmascookiecutters-01', 'christmasimprintcutters-01', 'proteincup-01'];
   const grid = document.getElementById('ttGrid');
   const items = ids.map(id => PRODUCTS.find(p => p.id === id)).filter(Boolean);
   if (!items.length) { grid.closest('.ttSection').remove(); return; }
