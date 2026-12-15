@@ -78,7 +78,7 @@ def build_xml(products=None, categories=None):
     ]
     # One entry per category page, with that category's product photos.
     for cat_name, href in categories:
-        in_cat = [p for p in products if p["category"] == cat_name]
+        in_cat = [p for p in products if p["category"] == cat_name or cat_name in p.get("alsoIn", [])]
         blocks.append(url_block(f"{SITE}{href}", "weekly", "0.8", imgs_for(in_cat)))
     # Gift guide: a curated page, listed with each featured product's main photo.
     by_id = {p["id"]: p for p in products}

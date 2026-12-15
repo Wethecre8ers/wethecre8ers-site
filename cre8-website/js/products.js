@@ -318,7 +318,7 @@ const PRODUCTS = [
     specs:[['Height','9 inches, including the pot'],['Width','3.5 inches'],['Ornament','One, in your choice of 8 colors'],['Tree and pot','Green tree, brown pot']]
   },
   {
-    id:'petstatue-01', category:'Personalized', name:'Personalized Pet Statue',
+    id:'petstatue-01', category:'Personalized', alsoIn:['Christmas'], name:'Personalized Pet Statue',
     slug:'personalized-pet-statue', seoTitle:'Personalized Pet Statue From Your Photo | WeTheCre8ers',
     seoDesc:'A 3D printed statue or ornament of your own pet, made from your photo and touched up by hand with paint. Made to order in the USA.',
     price:19.99, desc:'A 3D printed statue or ornament of your own pet, made from your photo and touched up by hand with paint. Roughly 3 x 3 inches. Made to order: after checkout, email your pet\'s photo to support@wethecre8ers.com with your order confirmation.',
@@ -613,11 +613,16 @@ function initCardGalleries(){
   });
 }
 
+// A product has one main `category`; `alsoIn` lists extra pages it also shows on.
+function inCategory(p, category){
+  return p.category === category || (p.alsoIn || []).includes(category);
+}
+
 // Home page / all-products grid (filtered by the chip row).
 function renderGrid(){
   const grid = document.getElementById('productGrid');
   if (!grid) return;
-  const items = PRODUCTS.filter(p => activeFilter==='All' || p.category===activeFilter);
+  const items = PRODUCTS.filter(p => activeFilter==='All' || inCategory(p, activeFilter));
   grid.innerHTML = items.map(productCardHTML).join('');
   initCardGalleries();
 }
@@ -626,7 +631,7 @@ function renderGrid(){
 function renderCategoryGrid(category){
   const grid = document.getElementById('productGrid');
   if (!grid) return;
-  grid.innerHTML = PRODUCTS.filter(p => p.category === category).map(productCardHTML).join('');
+  grid.innerHTML = PRODUCTS.filter(p => inCategory(p, category)).map(productCardHTML).join('');
   initCardGalleries();
 }
 

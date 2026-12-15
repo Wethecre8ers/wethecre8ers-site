@@ -240,6 +240,9 @@ def validate(products, categories):
         seen_slugs[slug] = pid
         if p.get("category") not in cat_names:
             problems.append(f"{pid}: category '{p.get('category')}' has no page in CATEGORY_PAGES")
+        for extra in p.get("alsoIn", []):
+            if extra not in cat_names:
+                problems.append(f"{pid}: alsoIn '{extra}' has no page in CATEGORY_PAGES")
         if not photos(p):
             problems.append(f"{pid}: needs at least one photo (non-video image)")
         for img in p.get("images", []):

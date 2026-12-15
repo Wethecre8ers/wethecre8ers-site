@@ -236,7 +236,7 @@ def noscript_block(page, products, categories):
                 "Products by category:<br>\n        " + "<br>\n        ".join(rows) + "\n      </p>")
     else:
         name = next(n for n, h in categories if h == page)
-        names = "; ".join(link(p) for p in products if p["category"] == name)
+        names = "; ".join(link(p) for p in products if p["category"] == name or name in p.get("alsoIn", []))
         body = ('<p class="catLinks">JavaScript is needed to add items to your cart. '
                 f'Products in this category: {names}. <a href="/shop.html">Browse all products</a>.</p>')
     return f"{MARK_START}\n    <noscript>\n      {body}\n    </noscript>\n    {MARK_END}"
