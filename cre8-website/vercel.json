@@ -7,7 +7,9 @@
     { "source": "/instagram", "destination": "/instagram.html" },
     { "source": "/instagram/", "destination": "/instagram.html" },
     { "source": "/facebook", "destination": "/facebook.html" },
-    { "source": "/facebook/", "destination": "/facebook.html" }
+    { "source": "/facebook/", "destination": "/facebook.html" },
+    { "source": "/youtube", "destination": "/youtube.html" },
+    { "source": "/youtube/", "destination": "/youtube.html" }
   ],
   "headers": [
     {

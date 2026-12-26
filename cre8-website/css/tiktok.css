@@ -1,6 +1,6 @@
 /* ============================================================
    Social link-in-bio pages (/tiktok, /tiktok-signs, /instagram,
-   /facebook). Shared so they all look alike. Mobile-first: a single
+   /facebook, /youtube). Shared so they all look alike. Mobile-first: a single
    narrow column of large tap targets, centered on desktop.
    ============================================================ */
 .ttPage{max-width:480px; margin:0 auto; padding:28px 20px 56px; text-align:center;}
