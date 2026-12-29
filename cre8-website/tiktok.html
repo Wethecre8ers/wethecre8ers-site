@@ -19,8 +19,8 @@
   <p class="ttTag">Veteran-owned. 3D printed in Inverness, FL.</p>
 
   <div class="ttBtns">
-    <a class="ttBtn gold" href="/shop-christmas.html">Shop Christmas</a>
-    <a class="ttBtn" href="/gift-guide.html">Gift Guide</a>
+    <a class="ttBtn gold" href="/shop-personalized.html">Shop Personalized Items</a>
+    <a class="ttBtn" href="/shop-inspirational-signs.html">Motivational Signs</a>
     <a class="ttBtn" href="/shop-health-fitness.html">New: Health &amp; Fitness</a>
     <a class="ttBtn" href="/shop.html">Shop All</a>
     <a class="ttBtn" href="https://wethecre8ersllc.etsy.com" target="_blank" rel="noopener noreferrer">Etsy shop</a>
@@ -33,19 +33,15 @@
 
   <noscript>
     <p class="ttNoscript">JavaScript is needed to add items to your cart.
-      <a href="/shop-christmas.html">Shop Christmas</a> &middot;
-      <a href="/gift-guide.html">Gift Guide</a> &middot;
+      <a href="/shop-personalized.html">Shop Personalized Items</a> &middot;
+      <a href="/shop-inspirational-signs.html">Motivational Signs</a> &middot;
       <a href="/shop-health-fitness.html">Health &amp; Fitness</a> &middot;
       <a href="/shop.html">Shop All</a> &middot;
       <a href="https://wethecre8ersllc.etsy.com" rel="noopener noreferrer">Etsy shop</a>.
       Featured:
-      <a href="/products/christmas-frog.html">Christmas Frog</a>,
-      <a href="/products/frosted-tabletop-christmas-tree.html">Frosted Tabletop Christmas Tree</a>,
-      <a href="/products/whimsical-curly-top-christmas-tree.html">Whimsical Curly-Top Christmas Tree</a>,
+      <a href="/products/custom-photo-light-box.html">Customized Photo Light Box</a>,
       <a href="/products/personalized-pet-statue.html">Personalized Pet Statue</a>,
-      <a href="/products/christmas-cookie-cutters.html">Christmas Cookie Cutters</a>,
-      <a href="/products/christmas-imprintable-cookie-cutters.html">Christmas Imprintable Cookie Cutters</a>,
-      <a href="/products/protein-cup.html">Protein Cup</a>.</p>
+      <a href="/products/name-display.html">Name Display</a>.</p>
   </noscript>
 </main>
 
@@ -66,13 +62,13 @@
 <script src="/js/checkout.js"></script>
 <script src="/js/layout.js"></script>
 <script>
-/* PAGE BOOTSTRAP — Barb's TikTok bio page: all products */
+/* PAGE BOOTSTRAP — Barb's TikTok bio page: personalized items */
 renderChrome();
 (function renderTikTokProducts(){
-  // Looked up by id from the catalog, in this order; prices come from products.js.
-  const ids = ['christmasfrog-01', 'christmastree-01', 'curlytoptree-01', 'petstatue-01', 'christmascookiecutters-01', 'christmasimprintcutters-01', 'proteincup-01'];
+  // Every Personalized product, in the same order as the home page's featured strip.
   const grid = document.getElementById('ttGrid');
-  const items = ids.map(id => PRODUCTS.find(p => p.id === id)).filter(Boolean);
+  const items = PRODUCTS.filter(p => p.category === 'Personalized')
+    .sort((a, b) => (a.featured || 999) - (b.featured || 999));
   if (!items.length) { grid.closest('.ttSection').remove(); return; }
   grid.innerHTML = items.map(featuredCardHTML).join('');
 })();
