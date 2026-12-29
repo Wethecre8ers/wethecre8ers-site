@@ -97,7 +97,9 @@ async function sendOrderEmail(paymentIntent) {
 
   let items = [];
   try {
-    items = JSON.parse(meta.items || '[]');
+    let itemsJson = meta.items || '';
+    for (let i = 2; meta[`items_${i}`]; i++) itemsJson += meta[`items_${i}`];
+    items = JSON.parse(itemsJson || '[]');
   } catch (_) { /* ignore parse issues, show raw below */ }
 
   const itemsHtml = items.length

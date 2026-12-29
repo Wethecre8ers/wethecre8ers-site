@@ -58,18 +58,11 @@ module.exports = async (req, res) => {
       if (product.needsPhoto) needsPhotoNames.push(product.name);
       taxLineItems.push({
         amount: lineAmount,
-        reference: item.productId,
+        reference: `${taxLineItems.length + 1}-${item.productId}`,
         tax_behavior: 'exclusive',
         tax_code: 'txcd_99999999' // general tangible goods — adjust per product if you need different tax treatment
       });
     }
-    // Shipping is its own taxable line — many states tax shipping charges
-    taxLineItems.push({
-      amount: FLAT_SHIPPING_CENTS,
-      reference: 'shipping',
-      tax_behavior: 'exclusive',
-      tax_code: 'txcd_92010001' // standard shipping tax code
-    });
 
     // Ask Stripe Tax to calculate the correct tax for this address.
     // If Stripe Tax isn't activated yet on this account (a real setup
@@ -83,6 +76,13 @@ module.exports = async (req, res) => {
       const calculation = await stripe.tax.calculations.create({
         currency: 'usd',
         line_items: taxLineItems,
+        // Shipping goes here, not in line_items: Stripe rejects 'shipping'
+        // as a line reference. Stripe applies each state's shipping rule.
+        shipping_cost: {
+          amount: FLAT_SHIPPING_CENTS,
+          tax_behavior: 'exclusive',
+          tax_code: 'txcd_92010001' // standard shipping tax code
+        },
         customer_details: {
           address: {
             line1: shipping.address,
@@ -99,6 +99,14 @@ module.exports = async (req, res) => {
       calculationId = calculation.id;
     } catch (taxErr) {
       console.error('Stripe Tax calculation skipped (charging $0 tax):', taxErr.message);
+    }
+
+    // Stripe caps each metadata value at 500 characters, so a big cart is
+    // split across items, items_2, items_3 ... and rejoined by the webhook.
+    const itemsJson = JSON.stringify(items);
+    const itemsMetadata = {};
+    for (let i = 0; i * 490 < itemsJson.length && i < 20; i++) {
+      itemsMetadata[i ? `items_${i + 1}` : 'items'] = itemsJson.slice(i * 490, (i + 1) * 490);
     }
 
     const paymentIntent = await stripe.paymentIntents.create({
@@ -121,7 +129,7 @@ module.exports = async (req, res) => {
         // Shipping is duplicated here (not just in the `shipping` field
         // above) because metadata reliably persists and displays,
         // regardless of any edge cases with the `shipping` parameter.
-        items: JSON.stringify(items).slice(0, 490),
+        ...itemsMetadata,
         ship_name: `${shipping.firstName} ${shipping.lastName}`.slice(0, 490),
         ship_email: shipping.email.slice(0, 490),
         ship_address: shipping.address.slice(0, 490),

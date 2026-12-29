@@ -67,18 +67,11 @@ module.exports = async (req, res) => {
       if (product.needsPhoto) needsPhotoNames.push(product.name);
       taxLineItems.push({
         amount: lineAmount,
-        reference: item.productId,
+        reference: `${taxLineItems.length + 1}-${item.productId}`,
         tax_behavior: 'exclusive',
         tax_code: 'txcd_99999999' // general tangible goods — adjust per product if you need different tax treatment
       });
     }
-    // Shipping is its own taxable line — many states tax shipping charges
-    taxLineItems.push({
-      amount: FLAT_SHIPPING_CENTS,
-      reference: 'shipping',
-      tax_behavior: 'exclusive',
-      tax_code: 'txcd_92010001' // standard shipping tax code
-    });
 
     // Ask Stripe Tax to recalculate for the new address. Same $0 fallback
     // as create-payment-intent.js if Stripe Tax isn't activated yet.
@@ -89,6 +82,13 @@ module.exports = async (req, res) => {
       const calculation = await stripe.tax.calculations.create({
         currency: 'usd',
         line_items: taxLineItems,
+        // Shipping goes here, not in line_items: Stripe rejects 'shipping'
+        // as a line reference. Stripe applies each state's shipping rule.
+        shipping_cost: {
+          amount: FLAT_SHIPPING_CENTS,
+          tax_behavior: 'exclusive',
+          tax_code: 'txcd_92010001' // standard shipping tax code
+        },
         customer_details: {
           address: {
             line1: shipping.address,
@@ -105,6 +105,15 @@ module.exports = async (req, res) => {
       calculationId = calculation.id;
     } catch (taxErr) {
       console.error('Stripe Tax calculation skipped (charging $0 tax):', taxErr.message);
+    }
+
+    // Stripe caps each metadata value at 500 characters, so a big cart is
+    // split across items, items_2, items_3 ... and rejoined by the webhook.
+    const itemsJson = JSON.stringify(items);
+    const itemsMetadata = {};
+    // Unused parts are sent as '' so Stripe removes ones left from before.
+    for (let i = 0; i < 20; i++) {
+      itemsMetadata[i ? `items_${i + 1}` : 'items'] = itemsJson.slice(i * 490, (i + 1) * 490);
     }
 
     const updated = await stripe.paymentIntents.update(paymentIntentId, {
@@ -125,7 +134,7 @@ module.exports = async (req, res) => {
         // the new address. metadata updates merge, so this overwrites the
         // originals (including tax_calculation_id, which the webhook uses
         // to record the tax transaction).
-        items: JSON.stringify(items).slice(0, 490),
+        ...itemsMetadata,
         ship_name: `${shipping.firstName} ${shipping.lastName}`.slice(0, 490),
         ship_email: (shipping.email || '').slice(0, 490),
         ship_address: shipping.address.slice(0, 490),
@@ -135,7 +144,7 @@ module.exports = async (req, res) => {
         subtotal_cents: String(subtotal),
         shipping_cents: String(FLAT_SHIPPING_CENTS),
         tax_cents: String(taxAmount),
-        ...(calculationId ? { tax_calculation_id: calculationId } : {}),
+        tax_calculation_id: calculationId || '',
         ...(needsPhotoNames.length ? { needs_photo: needsPhotoNames.join(', ').slice(0, 490) } : {})
       }
     });

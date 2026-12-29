@@ -44,17 +44,11 @@ module.exports = async (req, res) => {
       subtotal += lineAmount;
       taxLineItems.push({
         amount: lineAmount,
-        reference: item.productId,
+        reference: `${taxLineItems.length + 1}-${item.productId}`,
         tax_behavior: 'exclusive',
         tax_code: 'txcd_99999999'
       });
     }
-    taxLineItems.push({
-      amount: FLAT_SHIPPING_CENTS,
-      reference: 'shipping',
-      tax_behavior: 'exclusive',
-      tax_code: 'txcd_92010001'
-    });
 
     // If Stripe Tax isn't activated yet, fall back to $0 tax instead of
     // erroring — the front end just shows $0 until it's activated.
@@ -64,6 +58,13 @@ module.exports = async (req, res) => {
       const calculation = await stripe.tax.calculations.create({
         currency: 'usd',
         line_items: taxLineItems,
+        // Shipping goes here, not in line_items: Stripe rejects 'shipping'
+        // as a line reference. Stripe applies each state's shipping rule.
+        shipping_cost: {
+          amount: FLAT_SHIPPING_CENTS,
+          tax_behavior: 'exclusive',
+          tax_code: 'txcd_92010001' // standard shipping tax code
+        },
         customer_details: {
           address: {
             line1: shipping.address || '',

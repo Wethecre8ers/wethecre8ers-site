@@ -61,7 +61,7 @@ function openCheckout(){
         <div class="coStep">
           <h4><span class="n">2</span>Payment</h4>
           <div id="payment-element" style="min-height:44px;"></div>
-          <div id="payment-placeholder" style="font-size:12.5px; color:var(--silver); padding:12px 0; line-height:1.6;">Enter your shipping address above to choose a payment method — Apple&nbsp;Pay, Google&nbsp;Pay, PayPal, or card.</div>
+          <div id="payment-placeholder" style="font-size:12.5px; color:var(--silver); padding:12px 0; line-height:1.6;">Enter your shipping address above to choose a payment method — card, Apple&nbsp;Pay, Google&nbsp;Pay, Cash&nbsp;App&nbsp;Pay, Amazon&nbsp;Pay, or Link.</div>
           <div id="payment-errors" style="color:#e07a5f; font-size:12.5px; min-height:16px; margin-top:6px;"></div>
           <div class="stripeMark">${STRIPE_CONFIGURED ? 'Secured by Stripe' : 'Stripe not connected yet — see note below'}</div>
         </div>
