@@ -93,7 +93,7 @@ const PRODUCTS = [
     slug:'skull-planter', seoTitle:'3D Printed Skull Planter for Succulents | WeTheCre8ers',
     seoDesc:'A carved skull-and-vine planter, designed to hold a small succulent or cutting. 3D printed by Cre8 in your choice of color.',
     price:15.99, desc:'A carved skull-and-vine planter, designed to hold a small succulent or cutting.',
-    icon:'skull', images:['/images/products/skullplanter-1.jpg','/images/products/skullplanter-2.jpg','/images/products/skullplanter-3.jpg'], materials:['PLA Matte'], colors:['Black','Orange','Red','Brown','Tan','Blue','Green','White','Legacy Gold'], featured:7,
+    icon:'skull', images:['/images/products/skullplanter-1.jpg','/images/products/skullplanter-2.jpg','/images/products/skullplanter-3.jpg'], materials:['PLA Matte'], colors:['Black','Orange','Red','Brown','Tan','Blue','Green','White','Legacy Gold'],
     details:[
       'The Skull Planter is a 3D printed skull with an open top that forms the planting bowl. A vine with leaves wraps around one side of the skull, and the skull rests on a faceted, rock-like base. It stands 4.75 inches tall and 5.25 inches wide.',
       'It is designed to hold a small succulent or cutting. The bowl has a small drainage hole. This planter is for indoor use only.',
@@ -135,7 +135,7 @@ const PRODUCTS = [
     slug:'name-display', seoTitle:'Personalized Name Display Sign | WeTheCre8ers',
     seoDesc:'A clean standing name sign for a desk, shelf, or door, made to order with the name of your choice. 3D printed by Cre8.',
     price:8.99, desc:'A clean standing name sign for a desk, shelf, or door. Made to order in the name of your choice.',
-    icon:'plate', images:['/images/products/namedisplay-1.jpg','/images/products/namedisplay-2.jpg','/images/products/namedisplay-3.jpg'], needsPhoto:true, colorSlots:2, slotLabels:['First initial','Full name'],
+    icon:'plate', images:['/images/products/namedisplay-1.jpg','/images/products/namedisplay-2.jpg','/images/products/namedisplay-3.jpg'], needsPhoto:true, colorSlots:2, slotLabels:['First initial','Full name'], featured:8,
     madeToOrderNote:'after checkout, email the name you\'d like on your Name Display to support@wethecre8ers.com along with your order confirmation so we can get started. We can also make it in other sizes — email us for a quote.',
     materials:['PLA Matte'], colors:['Black','Orange','Red','Brown','Blue','White','Legacy Gold'],
     details:[
@@ -207,7 +207,7 @@ const PRODUCTS = [
     slug:'anyway-mother-teresa', seoTitle:'Mother Teresa Anyway Lighted Sign | WeTheCre8ers',
     seoDesc:'A backlit light board engraved with the "Anyway" poem attributed to Mother Teresa. A clean frosted panel when off, a warm glow when lit. Ships ready to display.',
     price:39.99, desc:'A backlit light board engraved with the "Anyway" poem attributed to Mother Teresa — the words glow warmly when lit and read as a clean frosted panel when off. Ships ready to display. Want a different quote or saying? Contact us for a custom quote.',
-    icon:'sign', images:['/images/products/anyway-mother-teresa-1.jpg','/images/products/anyway-mother-teresa-2.jpg','/images/products/anyway-mother-teresa-3.jpg'], asIs:true, materials:[], colors:[], featured:5,
+    icon:'sign', images:['/images/products/anyway-mother-teresa-1.jpg','/images/products/anyway-mother-teresa-2.jpg','/images/products/anyway-mother-teresa-3.jpg'], asIs:true, materials:[], colors:[], featured:3,
     details:[
       'This backlit light board is 6 inches wide and 9 inches tall and is 1.37 inches deep in its black frame, which is included. It is engraved with the "Anyway" poem attributed to Mother Teresa. The poem is set in rows, with a bold line ending in "anyway" after each stanza, and a credit line at the bottom reads "Mother Teresa."',
       'Unlit, the panel reads as a clean frosted panel with engraved lettering, as shown in our second photo. Lit, the words glow warmly, as shown in our first photo. It stands on a desk, plugs into a USB outlet for power, and ships ready to display.',
@@ -221,7 +221,7 @@ const PRODUCTS = [
     slug:'michael-jordan-lighted-quote', seoTitle:'Michael Jordan Lighted Quote Sign | WeTheCre8ers',
     seoDesc:'A backlit sign featuring Michael Jordan\'s "I\'ve missed more than 9000 shots" quote: bold when lit, a clean frosted panel when off. Ships ready to display.',
     price:39.99, desc:'A backlit motivational light board featuring Michael Jordan\'s "I\'ve missed more than 9000 shots" quote — bold when lit, a clean frosted panel when off. Ships ready to display. Want a different quote or saying? Contact us for a custom quote.',
-    icon:'sign', images:['/images/products/mjquote-1.jpg','/images/products/mjquote-2.jpg','/images/products/mjquote-3.jpg'], asIs:true, materials:[], colors:[], featured:4,
+    icon:'sign', images:['/images/products/mjquote-1.jpg','/images/products/mjquote-2.jpg','/images/products/mjquote-3.jpg'], asIs:true, materials:[], colors:[], featured:2,
     details:[
       'This backlit light board measures 8 inches tall and 6 inches wide and is 1.37 inches deep in its black frame, which is included. It features Michael Jordan\'s "I\'ve missed more than 9000 shots" quote. The quote is about learning from failure, and the panel pairs it with an image of a basketball player in a red jersey going up for a shot.',
       'Unlit, the panel reads as a pale engraved panel, as shown in our second photo. Lit, the quote and image glow in full color, as shown in our first photo. It stands on a desk, plugs into a USB outlet for power, and ships ready to display.',
@@ -235,7 +235,7 @@ const PRODUCTS = [
     slug:'troy-aikman-lighted-quote', seoTitle:'Troy Aikman Lighted Quote Sign | WeTheCre8ers',
     seoDesc:'A backlit sign with Troy Aikman\'s "I don\'t try to please anybody. I try to win." quote: bold when lit, a clean frosted panel when off. Ships ready to display.',
     price:39.99, desc:'A backlit motivational light board featuring Troy Aikman\'s "I don\'t try to please anybody. I try to win." quote — bold when lit, a clean frosted panel when off. Ships ready to display. Want a different quote or saying? Contact us for a custom quote.',
-    icon:'sign', images:['/images/products/aikmanquote-1.jpg','/images/products/aikmanquote-2.jpg','/images/products/aikmanquote-3.jpg'], asIs:true, materials:[], colors:[],
+    icon:'sign', images:['/images/products/aikmanquote-1.jpg','/images/products/aikmanquote-2.jpg','/images/products/aikmanquote-3.jpg'], asIs:true, materials:[], colors:[], featured:4,
     details:[
       'This backlit light board is 8 inches wide and 6 inches tall and is 1.37 inches deep in its black frame, which is included. It features Troy Aikman\'s quote "I don\'t try to please anybody. I try to win." The panel shows a football player seen from behind, looking out at a stadium, and a line on the left reads "Same effort, a higher standard, every day."',
       'Unlit, the panel reads as a pale engraved panel, as shown in our second photo. Lit, the quote and image glow in full color, as shown in our first photo. It stands on a desk, plugs into a USB outlet for power, and ships ready to display.',
@@ -249,7 +249,7 @@ const PRODUCTS = [
     slug:'nobody-cares', seoTitle:'Nobody Cares Work Harder Motivational Sign | WeTheCre8ers',
     seoDesc:'A "Nobody Cares — Work Harder" motivational panel. Choose your word color, with an optional frame.',
     price:5.99, desc:'A "Nobody Cares — Work Harder" motivational panel. Choose your word color; a frame is optional.',
-    icon:'sign', images:['/images/products/nobodycares-1.jpg'], asIs:true,
+    icon:'sign', images:['/images/products/nobodycares-1.jpg'], asIs:true, featured:5,
     wordColors:['Red','Grey','Green','White'],
     frameAddon:8.99, frameColors:['Black','Brown','Grey'],
     materials:[], colors:[],
@@ -281,7 +281,7 @@ const PRODUCTS = [
     slug:'christmas-frog', seoTitle:'Christmas Frog Santa Figurine | WeTheCre8ers',
     seoDesc:'A 3D printed Christmas frog figurine in a Santa suit and hat, holding up a peace sign. 4 inches tall, made to order by Cre8 in the USA.',
     price:24.99, desc:'A 3D printed frog figurine dressed as Santa Claus, with a red suit and hat and a peace sign. 4 inches tall.',
-    icon:'frog', images:['/images/products/christmasfrog-1.jpg','/images/products/christmasfrog-2.jpg','/images/products/christmasfrog-3.jpg'], asIs:true, materials:[], colors:[], featured:2,
+    icon:'frog', images:['/images/products/christmasfrog-1.jpg','/images/products/christmasfrog-2.jpg','/images/products/christmasfrog-3.jpg'], asIs:true, materials:[], colors:[],
     details:[
       'Christmas Frog is a 3D printed figurine of a frog dressed as Santa Claus. It wears a red Santa hat with white trim and a pom-pom, a red suit with white trim and a black belt with a gold buckle, and blue slippers with white stars, and it holds up a peace sign. The figurine is 4.00 inches tall, 2.54 inches wide, and 1.58 inches deep.',
       'Christmas Frog is printed in PLA and ships exactly as shown, with no color or material options to choose. It stands on its own, with no stand or base needed.',
@@ -294,7 +294,7 @@ const PRODUCTS = [
     slug:'frosted-tabletop-christmas-tree', seoTitle:'Frosted Tabletop Christmas Tree, 3D Printed | WeTheCre8ers',
     seoDesc:'A 3D printed tabletop Christmas tree with frosted green branches on a gold base. 5 inches tall, made to order by Cre8 in the USA.',
     price:9.99, desc:'A 3D printed tabletop Christmas tree with frosted green branches on a gold base. 5 inches tall.',
-    icon:'ornament', images:['/images/products/christmastree-1.jpg','/images/products/christmastree-2.jpg','/images/products/christmastree-movie.mp4'], asIs:true, materials:[], colors:[], featured:2.5,
+    icon:'ornament', images:['/images/products/christmastree-1.jpg','/images/products/christmastree-2.jpg','/images/products/christmastree-movie.mp4'], asIs:true, materials:[], colors:[],
     details:[
       'The Frosted Tabletop Christmas Tree is a small 3D printed Christmas tree with bushy green branches, frosted tips, and a round gold base. It is 5 inches tall, including the base, and 3.5 inches wide.',
       'The whole tree is 3D printed, including the base. It ships as shown, with no color options to choose.',
@@ -307,7 +307,7 @@ const PRODUCTS = [
     slug:'whimsical-curly-top-christmas-tree', seoTitle:'Whimsical Curly-Top Christmas Tree, 3D Printed | WeTheCre8ers',
     seoDesc:'A 9-inch 3D printed tabletop Christmas tree with a curly top, a brown pot, and an ornament in the color you choose. Made to order in the USA.',
     price:14.99, desc:'A 3D printed tabletop Christmas tree with a curly top, a brown pot, and one hanging ornament in the color you choose. 9 inches tall.',
-    icon:'ornament', images:['/images/products/curlytoptree-1.jpg','/images/products/curlytoptree-2.jpg','/images/products/curlytoptree-movie.mp4'], asIs:true, materials:[], colors:[], featured:2.75,
+    icon:'ornament', images:['/images/products/curlytoptree-1.jpg','/images/products/curlytoptree-2.jpg','/images/products/curlytoptree-movie.mp4'], asIs:true, materials:[], colors:[],
     wordColors:['Red','Black','Orange','Brown','Blue','Green','White','Legacy Gold'], wordColorLabel:'Ornament Color', wordColorPrefix:'Ornament: ',
     details:[
       'The Whimsical Curly-Top Christmas Tree is a 3D printed tree with layered green branches that curl over at the top to hold a single round ornament. It sits in a brown pot. It is 9 inches tall, including the pot, and 3.5 inches wide.',
@@ -322,7 +322,7 @@ const PRODUCTS = [
     slug:'personalized-pet-statue', seoTitle:'Personalized Pet Statue From Your Photo | WeTheCre8ers',
     seoDesc:'A 3D printed statue or ornament of your own pet, made from your photo and touched up by hand with paint. Made to order in the USA.',
     price:19.99, desc:'A 3D printed statue or ornament of your own pet, made from your photo and touched up by hand with paint. Roughly 3 x 3 inches. Made to order: after checkout, email your pet\'s photo to support@wethecre8ers.com with your order confirmation.',
-    icon:'frog', images:['/images/products/petstatue-1.jpg','/images/products/petstatue-4.jpg','/images/products/petstatue-movie.mp4','/images/products/petstatue-2.jpg','/images/products/petstatue-3.jpg'], asIs:true, needsPhoto:true, materials:[], colors:[], featured:2.9,
+    icon:'frog', images:['/images/products/petstatue-1.jpg','/images/products/petstatue-4.jpg','/images/products/petstatue-movie.mp4','/images/products/petstatue-2.jpg','/images/products/petstatue-3.jpg'], asIs:true, needsPhoto:true, materials:[], colors:[], featured:7,
     wordColors:['Statue','Statue with Santa hat','Ornament','Ornament with Santa hat'], wordColorLabel:'Style', wordColorPrefix:'Style: ', noXmasPromise:true,
     madeToOrderNote:'after checkout, email your pet\'s photo to support@wethecre8ers.com along with your order confirmation so we can get started. Clear photos from more than one angle help.',
     details:[
@@ -356,7 +356,7 @@ const PRODUCTS = [
     seoDesc:'A set of seven 3D printed Christmas cookie cutters with matching imprint stamps: Santa, Mrs. Claus, snowman, reindeer and more. Choose your color.',
     price:19.99, desc:'A set of seven 3D printed Christmas cookie cutters with matching imprint stamps: Santa, Mrs. Claus, snowman, reindeer, gingerbread man, ornament, and tree. Choose your color.',
     icon:'ornament', images:['/images/products/christmasimprintcutters-1.jpg','/images/products/christmasimprintcutters-2.jpg','/images/products/christmasimprintcutters-3.jpg'],
-    materials:['PLA'], colors:['Black','Orange','Red','Brown','Blue','Green','White','Legacy Gold'], featured:3,
+    materials:['PLA'], colors:['Black','Orange','Red','Brown','Blue','Green','White','Legacy Gold'],
     details:[
       'Christmas Imprintable Cookie Cutters is a set of seven Christmas designs, and each design comes as a pair: an imprint stamp and a matching cutter. The designs are Santa, Mrs. Claus, a snowman, a reindeer, a gingerbread man, an ornament, and a Christmas tree with gifts, so the set has 14 pieces in all.',
       'To use a pair, press the imprint stamp into rolled dough to mark the design, then cut around it with the matching cutter. The Santa piece in our dimensions photo is 3.09 inches tall, 2.46 inches wide, and 0.63 inch deep, and the other designs are about the same size.',
