@@ -3,6 +3,16 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-D116T888W4"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  // After some payment methods Stripe adds one-time payment details to the address; keep them out of analytics.
+  if (location.search.indexOf('payment_intent') > -1) { window.cre8ReturnQuery = location.search; history.replaceState(null, '', location.pathname); }
+  gtag('config', 'G-D116T888W4');
+</script>
 <title>Privacy Policy | WeTheCre8ers</title>
 <meta name="description" content="How WeTheCre8ers collects and uses information, including checkout details, Stripe payments, analytics and cookies, and how to ask us to delete your data.">
 <link rel="canonical" href="https://www.wethecre8ers.com/privacy-policy.html">
@@ -27,7 +37,7 @@
   <div class="wrap">
     <div class="eyebrow">Policies</div>
     <h1>Privacy Policy</h1>
-    <p class="updated">Last updated: October 20, 2026</p>
+    <p class="updated">Last updated: December 29, 2026</p>
     <p class="lede">This policy explains what information WeTheCre8ers LLC ("we" or "us") collects when you visit wethecre8ers.com or order from us, what we do with it, and the choices you have.</p>
 
     <h2>What we collect</h2>
@@ -36,7 +46,7 @@
       <li><b>When you contact us:</b> the name, email address, and message you send through our contact form, or anything you send us by email or phone.</li>
       <li><b>For personalized orders:</b> the names, photos, or other details you email us so we can make your piece.</li>
       <li><b>When you enter a contest:</b> the name, email address, and answers you submit on the entry form.</li>
-      <li><b>Automatically:</b> basic visit information through Vercel Analytics and our hosting provider (see below).</li>
+      <li><b>Automatically:</b> basic visit information through Vercel Analytics, Google Analytics, and our hosting provider (see below).</li>
     </ul>
 
     <h2>Payments</h2>
@@ -48,11 +58,12 @@
     <h2>Analytics, cookies, and similar technologies</h2>
     <ul>
       <li><b>Vercel Analytics:</b> we use it to see how many people visit and which pages they view. It collects information such as the pages viewed, the site that referred you, your country, your browser, and your device type. It is designed to be privacy-friendly: it doesn't use cookies and doesn't track you across other websites.</li>
-      <li><b>Cookies and local storage:</b> we don't set cookies of our own. Your browser's local storage remembers your shopping cart and whether you've hidden the contest banner. That information stays on your device.</li>
+      <li><b>Google Analytics:</b> we use it to understand how visitors use our site and what they buy. It uses cookies and collects information such as the pages viewed, items added to the cart or bought, order amounts, your device, and your approximate location. See <a href="https://policies.google.com/technologies/partner-sites" rel="noopener">how Google uses this information</a>. You can block it with your browser's cookie settings or <a href="https://tools.google.com/dlpage/gaoptout" rel="noopener">Google's opt-out add-on</a>.</li>
+      <li><b>Cookies and local storage:</b> apart from the Google Analytics cookies described above, we don't set cookies of our own. Your browser's local storage remembers your shopping cart and whether you've hidden the contest banner. That information stays on your device.</li>
       <li><b>Stripe:</b> Stripe may set cookies or use similar technologies to help detect fraud and keep payments secure.</li>
       <li><b>Google Fonts:</b> our pages load fonts from Google Fonts, so your browser contacts Google's servers to download them.</li>
     </ul>
-    <p>We don't run advertising or marketing trackers on our site.</p>
+    <p>We don't run advertising trackers on our site.</p>
 
     <h2>How we use your information</h2>
     <ul>
@@ -62,7 +73,7 @@
       <li>To keep records for taxes, accounting, and legal requirements.</li>
       <li>To keep the site working and understand how it's used.</li>
     </ul>
-    <p>We don't sell your personal information. We share it only with the services that help us run the store (Stripe, Resend, Vercel, and shipping carriers), or when the law requires it.</p>
+    <p>We don't sell your personal information. We share it only with the services that help us run the store (Stripe, Resend, Vercel, Google Analytics, and shipping carriers), or when the law requires it.</p>
 
     <h2>How long we keep it</h2>
     <p>We keep order records for as long as we need them to support you and to meet tax, accounting, and legal requirements. We keep contact messages and contest entries only as long as we need them to respond or run the contest.</p>

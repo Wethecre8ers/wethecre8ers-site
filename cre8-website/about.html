@@ -3,6 +3,16 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-D116T888W4"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  // After some payment methods Stripe adds one-time payment details to the address; keep them out of analytics.
+  if (location.search.indexOf('payment_intent') > -1) { window.cre8ReturnQuery = location.search; history.replaceState(null, '', location.pathname); }
+  gtag('config', 'G-D116T888W4');
+</script>
 <title>About WeTheCre8ers | Veteran-Owned 3D Printing in the USA</title>
 <meta name="description" content="WeTheCre8ers LLC is a veteran-owned company in Inverness, Florida. We design and 3D print products to order in the USA. See who we are and how we work.">
 <link rel="canonical" href="https://www.wethecre8ers.com/about.html">

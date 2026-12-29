@@ -35,6 +35,10 @@ if (STRIPE_CONFIGURED && window.Stripe) {
 */
 function openCheckout(){
   if(cart.length===0) return;
+  gaTrack('begin_checkout', () => ({
+    currency: 'USD', value: Number(cartTotal().toFixed(2)),
+    items: cart.map(c => gaItem(c, c.qty))
+  }));
   closeCart();
   const sub = cartTotal();
   const shipping = 6.5;
@@ -285,9 +289,29 @@ function mountPaymentElement(clientSecret){
   payBtn.textContent = window._checkoutTotalCents ? `Pay ${money(window._checkoutTotalCents / 100)}` : 'Pay';
 }
 
+/* GA4 purchase event, once per PaymentIntent. value is the items only;
+   shipping and tax are reported separately, as GA4 recommends. */
+function trackPurchase(paymentIntent){
+  try {
+    if (!paymentIntent || paymentIntent.status !== 'succeeded' || typeof window.gtag !== 'function') return;
+    const key = 'cre8_ga_purchase_' + paymentIntent.id;
+    if (sessionStorage.getItem(key)) return;
+    const lines = cart.length ? cart : JSON.parse(sessionStorage.getItem('cre8_pending_cart') || '[]');
+    const items = lines.map(c => gaItem(c, c.qty));
+    const value = Number(items.reduce((sum, i) => sum + i.price * i.quantity, 0).toFixed(2));
+    const shipping = 6.5;
+    const tax = Math.max(0, Number((paymentIntent.amount / 100 - value - shipping).toFixed(2)));
+    sessionStorage.setItem(key, '1');
+    window.gtag('event', 'purchase', {
+      transaction_id: paymentIntent.id, currency: 'USD', value, shipping, tax, items
+    });
+  } catch (_) {}
+}
+
 /* Shared success handling for inline payments (card / Apple Pay / Google
    Pay) and for redirect returns (PayPal). */
 function completeOrder(paymentIntent){
+  trackPurchase(paymentIntent);
   let pending = {};
   try { pending = JSON.parse(sessionStorage.getItem('cre8_pending_order') || '{}'); } catch (_) {}
   sessionStorage.removeItem('cre8_pending_order');
@@ -311,7 +335,7 @@ function completeOrder(paymentIntent){
    appends the PaymentIntent details to the URL. Check its status on load
    and show the right screen. */
 async function handleCheckoutReturn(){
-  const params = new URLSearchParams(window.location.search);
+  const params = new URLSearchParams(window.cre8ReturnQuery || window.location.search);
   const clientSecret = params.get('payment_intent_client_secret');
   if (!clientSecret || !STRIPE_CONFIGURED || !stripeClient) return;
 

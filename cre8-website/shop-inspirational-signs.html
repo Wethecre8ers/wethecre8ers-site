@@ -3,6 +3,16 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-D116T888W4"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  // After some payment methods Stripe adds one-time payment details to the address; keep them out of analytics.
+  if (location.search.indexOf('payment_intent') > -1) { window.cre8ReturnQuery = location.search; history.replaceState(null, '', location.pathname); }
+  gtag('config', 'G-D116T888W4');
+</script>
 <title>Lighted Quote Signs &amp; Light Boards | WeTheCre8ers</title>
 <meta name="description" content="Backlit inspirational light boards from Cre8: lighted quote signs featuring Mother Teresa, Michael Jordan, and Troy Aikman. Custom quotes on request.">
 <link rel="canonical" href="https://www.wethecre8ers.com/shop-inspirational-signs.html">

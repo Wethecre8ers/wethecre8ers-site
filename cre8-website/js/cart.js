@@ -33,11 +33,35 @@ function saveCart(){
 
 let cart = loadCart(); // {productId, qty, material, color}
 
+/* ---------------- Google Analytics (GA4) events ---------------- */
+// One cart line in the shape GA4 expects.
+function gaItem(c, qty){
+  const p = PRODUCTS.find(x=>x.id===c.productId);
+  const variant = [c.material, c.color, c.frame ? `${c.frame} frame` : '']
+    .filter(v => v && v !== 'As-is').join(' / ');
+  return {
+    item_id: c.productId, item_name: p.name, item_category: p.category,
+    ...(variant ? { item_variant: variant } : {}),
+    price: linePrice(c), quantity: qty
+  };
+}
+// Analytics must never break the cart or checkout (it may be ad-blocked),
+// so the event is built and sent entirely inside try/catch.
+function gaTrack(event, buildParams){
+  try {
+    if (typeof window.gtag === 'function') window.gtag('event', event, buildParams());
+  } catch (_) {}
+}
+
 function addToCart(id, qty, material, color, frame){
   frame = frame || '';
   const existing = cart.find(c => c.productId===id && c.material===material && c.color===color && (c.frame||'')===frame);
   if(existing){ existing.qty += qty; } else { cart.push({productId:id, qty, material, color, frame}); }
   updateCartUI();
+  gaTrack('add_to_cart', () => {
+    const item = gaItem({ productId:id, material, color, frame }, qty);
+    return { currency: 'USD', value: Number((item.price * qty).toFixed(2)), items: [item] };
+  });
 }
 function changeQty(idx, delta){
   cart[idx].qty += delta;
