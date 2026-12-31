@@ -207,6 +207,14 @@
       <image:title>Locked In</image:title>
     </image:image>
     <image:image>
+      <image:loc>https://www.wethecre8ers.com/images/products/perseverance-1.jpg</image:loc>
+      <image:title>Perseverance: Portrait of an Achiever</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.wethecre8ers.com/images/products/perseverance-2.jpg</image:loc>
+      <image:title>Perseverance: Portrait of an Achiever</image:title>
+    </image:image>
+    <image:image>
       <image:loc>https://www.wethecre8ers.com/images/products/nobodycares-1.jpg</image:loc>
       <image:title>Nobody Cares</image:title>
     </image:image>
@@ -575,6 +583,14 @@
     <image:image>
       <image:loc>https://www.wethecre8ers.com/images/products/lockedin-2.jpg</image:loc>
       <image:title>Locked In</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.wethecre8ers.com/images/products/perseverance-1.jpg</image:loc>
+      <image:title>Perseverance: Portrait of an Achiever</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.wethecre8ers.com/images/products/perseverance-2.jpg</image:loc>
+      <image:title>Perseverance: Portrait of an Achiever</image:title>
     </image:image>
     <image:image>
       <image:loc>https://www.wethecre8ers.com/images/products/nobodycares-1.jpg</image:loc>
@@ -1017,6 +1033,19 @@
     <image:image>
       <image:loc>https://www.wethecre8ers.com/images/products/lockedin-2.jpg</image:loc>
       <image:title>Locked In</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://www.wethecre8ers.com/products/perseverance-portrait-of-an-achiever.html</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <image:image>
+      <image:loc>https://www.wethecre8ers.com/images/products/perseverance-1.jpg</image:loc>
+      <image:title>Perseverance: Portrait of an Achiever</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.wethecre8ers.com/images/products/perseverance-2.jpg</image:loc>
+      <image:title>Perseverance: Portrait of an Achiever</image:title>
     </image:image>
   </url>
   <url>

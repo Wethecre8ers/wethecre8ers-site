@@ -206,70 +206,84 @@ const PRODUCTS = [
     id:'anyway-mother-teresa-01', category:'Inspirational Signs & Light Boards', name:'Anyway - Mother Teresa',
     slug:'anyway-mother-teresa', seoTitle:'Mother Teresa Anyway Lighted Sign | WeTheCre8ers',
     seoDesc:'A backlit light board engraved with the "Anyway" poem attributed to Mother Teresa. A clean frosted panel when off, a warm glow when lit. Ships ready to display.',
-    price:39.99, sizes:[{label:'4.5 x 6.5 in', price:29.99}, {label:'6 x 9 in', price:39.99}], desc:'A backlit light board engraved with the "Anyway" poem attributed to Mother Teresa — the words glow warmly when lit and read as a clean frosted panel when off. Ships ready to display. Want a different quote or saying? Contact us for a custom quote.',
+    price:39.99, sizes:[{label:'4.5 x 6.5 in', price:29.99}, {label:'6 x 9 in', price:39.99}, {label:'8 x 10 in', price:49.99}], desc:'A backlit light board engraved with the "Anyway" poem attributed to Mother Teresa — the words glow warmly when lit and read as a clean frosted panel when off. Ships ready to display. Want a different quote or saying? Contact us for a custom quote.',
     icon:'sign', images:['/images/products/anyway-mother-teresa-1.jpg','/images/products/anyway-mother-teresa-2.jpg','/images/products/anyway-mother-teresa-3.jpg'], asIs:true, materials:[], colors:[], featured:3,
     details:[
-      'This backlit light board comes in two sizes, 4.5 x 6.5 inches or 6 x 9 inches (width by height), and is 1.37 inches deep in its black frame, which is included. It is engraved with the "Anyway" poem attributed to Mother Teresa. The poem is set in rows, with a bold line ending in "anyway" after each stanza, and a credit line at the bottom reads "Mother Teresa."',
+      'This backlit light board comes in three sizes, 4.5 x 6.5 inches, 6 x 9 inches or 8 x 10 inches (width by height), and is 1.37 inches deep in its black frame, which is included. It is engraved with the "Anyway" poem attributed to Mother Teresa. The poem is set in rows, with a bold line ending in "anyway" after each stanza, and a credit line at the bottom reads "Mother Teresa."',
       'Unlit, the panel reads as a clean frosted panel with engraved lettering, as shown in our second photo. Lit, the words glow warmly, as shown in our first photo. It stands on a desk, plugs into a USB outlet for power, and ships ready to display.',
       'Want a different quote or saying? Contact us for a custom quote on our [Contact page](/contact.html).',
       'The light board is printed in PLA. Every light board is made to order in the USA.'
     ],
-    specs:[['Size','4.5 x 6.5 in or 6 x 9 in (width x height)'],['Depth','1.37 inches, in the frame'],['Frame','Black, included'],['Display','Stands on a desk'],['Power','Plugs into a USB outlet'],['Material','PLA']]
+    specs:[['Size','4.5 x 6.5 in, 6 x 9 in or 8 x 10 in (width x height)'],['Depth','1.37 inches, in the frame'],['Frame','Black, included'],['Display','Stands on a desk'],['Power','Plugs into a USB outlet'],['Material','PLA']]
   },
   {
     id:'mjquote-01', category:'Inspirational Signs & Light Boards', name:'Michael Jordan Lighted Quote',
     slug:'michael-jordan-lighted-quote', seoTitle:'Michael Jordan Lighted Quote Sign | WeTheCre8ers',
     seoDesc:'A backlit sign featuring Michael Jordan\'s "I\'ve missed more than 9000 shots" quote: bold when lit, a clean frosted panel when off. Ships ready to display.',
-    price:39.99, sizes:[{label:'4.5 x 6.5 in', price:29.99}, {label:'6 x 8 in', price:39.99}], desc:'A backlit motivational light board featuring Michael Jordan\'s "I\'ve missed more than 9000 shots" quote — bold when lit, a clean frosted panel when off. Ships ready to display. Want a different quote or saying? Contact us for a custom quote.',
+    price:39.99, sizes:[{label:'4.5 x 6.5 in', price:29.99}, {label:'6 x 8 in', price:39.99}, {label:'8 x 10 in', price:49.99}], desc:'A backlit motivational light board featuring Michael Jordan\'s "I\'ve missed more than 9000 shots" quote — bold when lit, a clean frosted panel when off. Ships ready to display. Want a different quote or saying? Contact us for a custom quote.',
     icon:'sign', images:['/images/products/mjquote-1.jpg','/images/products/mjquote-2.jpg','/images/products/mjquote-3.jpg'], asIs:true, materials:[], colors:[], featured:2,
     details:[
-      'This backlit light board comes in two sizes, 4.5 x 6.5 inches or 6 x 8 inches (width by height), and is 1.37 inches deep in its black frame, which is included. It features Michael Jordan\'s "I\'ve missed more than 9000 shots" quote. The quote is about learning from failure, and the panel pairs it with an image of a basketball player in a red jersey going up for a shot.',
+      'This backlit light board comes in three sizes, 4.5 x 6.5 inches, 6 x 8 inches or 8 x 10 inches (width by height), and is 1.37 inches deep in its black frame, which is included. It features Michael Jordan\'s "I\'ve missed more than 9000 shots" quote. The quote is about learning from failure, and the panel pairs it with an image of a basketball player in a red jersey going up for a shot.',
       'Unlit, the panel reads as a pale engraved panel, as shown in our second photo. Lit, the quote and image glow in full color, as shown in our first photo. It stands on a desk, plugs into a USB outlet for power, and ships ready to display.',
       'Want a different quote or saying? Contact us for a custom quote on our [Contact page](/contact.html).',
       'The light board is printed in PLA. Every light board is made to order in the USA.'
     ],
-    specs:[['Size','4.5 x 6.5 in or 6 x 8 in (width x height)'],['Depth','1.37 inches, in the frame'],['Frame','Black, included'],['Display','Stands on a desk'],['Power','Plugs into a USB outlet'],['Material','PLA']]
+    specs:[['Size','4.5 x 6.5 in, 6 x 8 in or 8 x 10 in (width x height)'],['Depth','1.37 inches, in the frame'],['Frame','Black, included'],['Display','Stands on a desk'],['Power','Plugs into a USB outlet'],['Material','PLA']]
   },
   {
     id:'aikmanquote-01', category:'Inspirational Signs & Light Boards', name:'Troy Aikman Lighted Quote',
     slug:'troy-aikman-lighted-quote', seoTitle:'Troy Aikman Lighted Quote Sign | WeTheCre8ers',
     seoDesc:'A backlit sign with Troy Aikman\'s "I don\'t try to please anybody. I try to win." quote: bold when lit, a clean frosted panel when off. Ships ready to display.',
-    price:39.99, sizes:[{label:'6.5 x 4.5 in', price:29.99}, {label:'8 x 6 in', price:39.99}], desc:'A backlit motivational light board featuring Troy Aikman\'s "I don\'t try to please anybody. I try to win." quote — bold when lit, a clean frosted panel when off. Ships ready to display. Want a different quote or saying? Contact us for a custom quote.',
+    price:39.99, sizes:[{label:'6.5 x 4.5 in', price:29.99}, {label:'8 x 6 in', price:39.99}, {label:'10 x 8 in', price:49.99}], desc:'A backlit motivational light board featuring Troy Aikman\'s "I don\'t try to please anybody. I try to win." quote — bold when lit, a clean frosted panel when off. Ships ready to display. Want a different quote or saying? Contact us for a custom quote.',
     icon:'sign', images:['/images/products/aikmanquote-1.jpg','/images/products/aikmanquote-2.jpg','/images/products/aikmanquote-3.jpg'], asIs:true, materials:[], colors:[], featured:4,
     details:[
-      'This backlit light board comes in two sizes, 6.5 x 4.5 inches or 8 x 6 inches (width by height), and is 1.37 inches deep in its black frame, which is included. It features Troy Aikman\'s quote "I don\'t try to please anybody. I try to win." The panel shows a football player seen from behind, looking out at a stadium, and a line on the left reads "Same effort, a higher standard, every day."',
+      'This backlit light board comes in three sizes, 6.5 x 4.5 inches, 8 x 6 inches or 10 x 8 inches (width by height), and is 1.37 inches deep in its black frame, which is included. It features Troy Aikman\'s quote "I don\'t try to please anybody. I try to win." The panel shows a football player seen from behind, looking out at a stadium, and a line on the left reads "Same effort, a higher standard, every day."',
       'Unlit, the panel reads as a pale engraved panel, as shown in our second photo. Lit, the quote and image glow in full color, as shown in our first photo. It stands on a desk, plugs into a USB outlet for power, and ships ready to display.',
       'Want a different quote or saying? Contact us for a custom quote on our [Contact page](/contact.html).',
       'The light board is printed in PLA. Every light board is made to order in the USA.'
     ],
-    specs:[['Size','6.5 x 4.5 in or 8 x 6 in (width x height)'],['Depth','1.37 inches, in the frame'],['Frame','Black, included'],['Display','Stands on a desk'],['Power','Plugs into a USB outlet'],['Material','PLA']]
+    specs:[['Size','6.5 x 4.5 in, 8 x 6 in or 10 x 8 in (width x height)'],['Depth','1.37 inches, in the frame'],['Frame','Black, included'],['Display','Stands on a desk'],['Power','Plugs into a USB outlet'],['Material','PLA']]
   },
   {
     id:'lionsheep-01', category:'Inspirational Signs & Light Boards', name:'Lion vs. Sheep',
     slug:'lion-vs-sheep', seoTitle:'Lion vs. Sheep Lighted Quote Sign | WeTheCre8ers',
-    seoDesc:'A backlit sign reading "A lion does not concern himself with the opinions of sheep." Bold when lit, a pale engraved panel when off. Two sizes.',
-    price:39.99, sizes:[{label:'4.5 x 6.5 in', price:29.99}, {label:'6 x 8 in', price:39.99}], desc:'A backlit motivational light board reading "A lion does not concern himself with the opinions of sheep." Bold when lit. Ships ready to display. Want a different quote or saying? Contact us for a custom quote.',
+    seoDesc:'A backlit sign reading "A lion does not concern himself with the opinions of sheep." Bold when lit, a pale engraved panel when off. Three sizes.',
+    price:39.99, sizes:[{label:'4.5 x 6.5 in', price:29.99}, {label:'6 x 8 in', price:39.99}, {label:'8 x 10 in', price:49.99}], desc:'A backlit motivational light board reading "A lion does not concern himself with the opinions of sheep." Bold when lit. Ships ready to display. Want a different quote or saying? Contact us for a custom quote.',
     icon:'sign', images:['/images/products/lionsheep-1.jpg','/images/products/lionsheep-2.jpg'], asIs:true, materials:[], colors:[], featured:4.5,
     details:[
-      'This backlit light board comes in two sizes, 4.5 x 6.5 inches or 6 x 8 inches (width by height), and is 1.37 inches deep in its black frame, which is included. It pairs a lion with the words "A lion does not concern himself with the opinions of sheep."',
+      'This backlit light board comes in three sizes, 4.5 x 6.5 inches, 6 x 8 inches or 8 x 10 inches (width by height), and is 1.37 inches deep in its black frame, which is included. It pairs a lion with the words "A lion does not concern himself with the opinions of sheep."',
       'Unlit, the panel reads as a pale engraved panel, as shown in our second photo. Lit, the lion and words glow in full color, as shown in our first photo. It stands on a desk, plugs into a USB outlet for power, and ships ready to display.',
       'Want a different quote or saying? Contact us for a custom quote on our [Contact page](/contact.html).',
       'The light board is printed in PLA. Every light board is made to order in the USA.'
     ],
-    specs:[['Size','4.5 x 6.5 in or 6 x 8 in (width x height)'],['Depth','1.37 inches, in the frame'],['Frame','Black, included'],['Display','Stands on a desk'],['Power','Plugs into a USB outlet'],['Material','PLA']]
+    specs:[['Size','4.5 x 6.5 in, 6 x 8 in or 8 x 10 in (width x height)'],['Depth','1.37 inches, in the frame'],['Frame','Black, included'],['Display','Stands on a desk'],['Power','Plugs into a USB outlet'],['Material','PLA']]
   },
   {
     id:'lockedin-01', category:'Inspirational Signs & Light Boards', name:'Locked In',
     slug:'locked-in', seoTitle:'Locked In Lighted Basketball Sign | WeTheCre8ers',
-    seoDesc:'A backlit basketball sign with the words "lock in.": a player face to face with the ball. Bold when lit, a pale engraved panel when off. Two sizes.',
-    price:39.99, sizes:[{label:'4.5 x 6.5 in', price:29.99}, {label:'6 x 8 in', price:39.99}], desc:'A backlit motivational light board with the words "lock in." and a basketball player face to face with the ball. Ships ready to display.',
+    seoDesc:'A backlit basketball sign with the words "lock in.": a player face to face with the ball. Bold when lit, a pale engraved panel when off. Three sizes.',
+    price:39.99, sizes:[{label:'4.5 x 6.5 in', price:29.99}, {label:'6 x 8 in', price:39.99}, {label:'8 x 10 in', price:49.99}], desc:'A backlit motivational light board with the words "lock in." and a basketball player face to face with the ball. Ships ready to display.',
     icon:'sign', images:['/images/products/lockedin-1.jpg','/images/products/lockedin-2.jpg'], asIs:true, materials:[], colors:[], featured:4.6,
     details:[
-      'This backlit light board comes in two sizes, 4.5 x 6.5 inches or 6 x 8 inches (width by height), and is 1.37 inches deep in its black frame, which is included. It shows a basketball player face to face with the ball and the words "lock in." The signature in the corner is a printed part of the artwork, not a hand-signed autograph.',
+      'This backlit light board comes in three sizes, 4.5 x 6.5 inches, 6 x 8 inches or 8 x 10 inches (width by height), and is 1.37 inches deep in its black frame, which is included. It shows a basketball player face to face with the ball and the words "lock in." The signature in the corner is a printed part of the artwork, not a hand-signed autograph.',
       'Unlit, the panel reads as a pale engraved panel, as shown in our second photo. Lit, the artwork glows, as shown in our first photo. It stands on a desk, plugs into a USB outlet for power, and ships ready to display.',
       'The light board is printed in PLA. Every light board is made to order in the USA.'
     ],
-    specs:[['Size','4.5 x 6.5 in or 6 x 8 in (width x height)'],['Depth','1.37 inches, in the frame'],['Frame','Black, included'],['Display','Stands on a desk'],['Power','Plugs into a USB outlet'],['Material','PLA']]
+    specs:[['Size','4.5 x 6.5 in, 6 x 8 in or 8 x 10 in (width x height)'],['Depth','1.37 inches, in the frame'],['Frame','Black, included'],['Display','Stands on a desk'],['Power','Plugs into a USB outlet'],['Material','PLA']]
+  },
+  {
+    id:'perseverance-01', category:'Inspirational Signs & Light Boards', name:'Perseverance: Portrait of an Achiever',
+    slug:'perseverance-portrait-of-an-achiever', seoTitle:'Lincoln Perseverance Lighted Sign | WeTheCre8ers',
+    seoDesc:'A backlit sign tracing Abraham Lincoln\'s setbacks on the way to the presidency. Bold when lit, a pale engraved panel when off. Three sizes.',
+    price:39.99, sizes:[{label:'4.5 x 6.5 in', price:29.99}, {label:'6 x 8 in', price:39.99}, {label:'8 x 10 in', price:49.99}], desc:'A backlit motivational light board tracing Abraham Lincoln\'s setbacks, from losing his mother to lost elections, before he was elected President in 1860. The photo shows a square version for illustration; yours is printed in the size you choose.',
+    icon:'sign', images:['/images/products/perseverance-1.jpg','/images/products/perseverance-2.jpg'], asIs:true, materials:[], colors:[], featured:4.7,
+    details:[
+      'This backlit light board comes in three sizes, 4.5 x 6.5 inches, 6 x 8 inches or 8 x 10 inches (width by height), and is 1.37 inches deep in its black frame, which is included. It shows a portrait of Abraham Lincoln beside a timeline of his setbacks, ending with "1860 Elected President."',
+      'Unlit, the panel reads as a pale engraved panel, as shown in our second photo. Lit, the portrait and timeline glow in full color, as shown in our first photo. It stands on a desk, plugs into a USB outlet for power, and ships ready to display.',
+      'Want a different quote or saying? Contact us for a custom quote on our [Contact page](/contact.html).',
+      'The light board is printed in PLA. Every light board is made to order in the USA.'
+    ],
+    specs:[['Size','4.5 x 6.5 in, 6 x 8 in or 8 x 10 in (width x height)'],['Depth','1.37 inches, in the frame'],['Frame','Black, included'],['Display','Stands on a desk'],['Power','Plugs into a USB outlet'],['Material','PLA']]
   },
   {
     id:'nobodycares-01', category:'Inspirational Signs & Light Boards', name:'Nobody Cares',
