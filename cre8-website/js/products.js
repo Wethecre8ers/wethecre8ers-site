@@ -259,6 +259,19 @@ const PRODUCTS = [
     specs:[['Size','4.5 x 6.5 in or 6 x 8 in (width x height)'],['Depth','1.37 inches, in the frame'],['Frame','Black, included'],['Display','Stands on a desk'],['Power','Plugs into a USB outlet'],['Material','PLA']]
   },
   {
+    id:'lockedin-01', category:'Inspirational Signs & Light Boards', name:'Locked In',
+    slug:'locked-in', seoTitle:'Locked In Lighted Basketball Sign | WeTheCre8ers',
+    seoDesc:'A backlit basketball sign with the words "lock in.": a player face to face with the ball. Bold when lit, a pale engraved panel when off. Two sizes.',
+    price:39.99, sizes:[{label:'4.5 x 6.5 in', price:29.99}, {label:'6 x 8 in', price:39.99}], desc:'A backlit motivational light board with the words "lock in." and a basketball player face to face with the ball. Ships ready to display.',
+    icon:'sign', images:['/images/products/lockedin-1.jpg','/images/products/lockedin-2.jpg'], asIs:true, materials:[], colors:[], featured:4.6,
+    details:[
+      'This backlit light board comes in two sizes, 4.5 x 6.5 inches or 6 x 8 inches (width by height), and is 1.37 inches deep in its black frame, which is included. It shows a basketball player face to face with the ball and the words "lock in." The signature in the corner is a printed part of the artwork, not a hand-signed autograph.',
+      'Unlit, the panel reads as a pale engraved panel, as shown in our second photo. Lit, the artwork glows, as shown in our first photo. It stands on a desk, plugs into a USB outlet for power, and ships ready to display.',
+      'The light board is printed in PLA. Every light board is made to order in the USA.'
+    ],
+    specs:[['Size','4.5 x 6.5 in or 6 x 8 in (width x height)'],['Depth','1.37 inches, in the frame'],['Frame','Black, included'],['Display','Stands on a desk'],['Power','Plugs into a USB outlet'],['Material','PLA']]
+  },
+  {
     id:'nobodycares-01', category:'Inspirational Signs & Light Boards', name:'Nobody Cares',
     slug:'nobody-cares', seoTitle:'Nobody Cares Work Harder Motivational Sign | WeTheCre8ers',
     seoDesc:'A "Nobody Cares — Work Harder" motivational panel. Choose your word color, with an optional frame.',
