@@ -265,3 +265,88 @@ function renderChrome(){
 
 <div class="toast" id="toast"><span class="dot"></span><span id="toastMsg"></span></div>`);
 }
+
+/* ---------------- Photo zoom ---------------- */
+// Click or tap a product's main photo to see it full screen, then again for 2x.
+// Products marked `zoom:true` also have a larger "-zoom.jpg" copy of each photo,
+// which is only downloaded when someone zooms.
+function openZoom(img){
+  const path = new URL(img.src, location.href).pathname;
+  const sharp = typeof PRODUCTS !== 'undefined' && PRODUCTS.some(p => p.zoom && p.images.includes(path));
+  const box = document.createElement('div');
+  box.className = 'zoomOverlay';
+  box.setAttribute('role', 'dialog');
+  box.setAttribute('aria-modal', 'true');
+  box.setAttribute('aria-label', 'Zoomed photo');
+  box.innerHTML = '<div class="zoomScroll"><img draggable="false"></div>'
+    + '<button type="button" class="zoomClose" aria-label="Close">&times;</button>'
+    + '<button type="button" class="zoomToggle">Zoom 2&times;</button>';
+  const scroller = box.querySelector('.zoomScroll');
+  const big = box.querySelector('img');
+  const toggleBtn = box.querySelector('.zoomToggle');
+  let zoomed = false, drag = null, dragged = false;
+
+  // Size the photo to fit the screen, or twice that when zoomed.
+  function size(){
+    if (!big.naturalWidth) return;
+    const fit = Math.min(scroller.clientWidth / big.naturalWidth, scroller.clientHeight / big.naturalHeight);
+    big.style.width = Math.round(big.naturalWidth * fit * (zoomed ? 2 : 1)) + 'px';
+  }
+  // Zoom in around the point that was clicked (the middle, for the button).
+  function toggle(x, y){
+    const r = big.getBoundingClientRect();
+    const fx = x == null ? 0.5 : (x - r.left) / r.width;
+    const fy = y == null ? 0.5 : (y - r.top) / r.height;
+    zoomed = !zoomed;
+    size();
+    box.classList.toggle('zoomed', zoomed);
+    toggleBtn.innerHTML = zoomed ? 'Zoom out' : 'Zoom 2&times;';
+    if (zoomed) {
+      scroller.scrollLeft = big.offsetLeft + fx * big.offsetWidth - scroller.clientWidth / 2;
+      scroller.scrollTop = big.offsetTop + fy * big.offsetHeight - scroller.clientHeight / 2;
+    }
+  }
+  const before = document.activeElement, overflow = document.body.style.overflow;
+  function close(){
+    box.remove();
+    document.body.style.overflow = overflow;
+    removeEventListener('keydown', onKey);
+    removeEventListener('resize', size);
+    if (before && before.focus) before.focus();
+  }
+  function onKey(e){ if (e.key === 'Escape') close(); }
+
+  big.alt = img.alt;
+  big.onload = size;
+  big.onerror = () => { big.onerror = null; big.src = img.src; };
+  big.src = sharp ? path.replace(/\.jpg$/, '-zoom.jpg') : img.src;
+  box.querySelector('.zoomClose').onclick = close;
+  toggleBtn.onclick = () => toggle();
+  big.onclick = e => { if (!dragged) toggle(e.clientX, e.clientY); };
+  scroller.onclick = e => { if (e.target === scroller && !zoomed) close(); };
+  // Mouse users drag to move around; touch screens scroll on their own.
+  scroller.onpointerdown = e => {
+    dragged = false;
+    if (e.pointerType !== 'mouse' || !zoomed) return;
+    drag = { x: e.clientX, y: e.clientY, left: scroller.scrollLeft, top: scroller.scrollTop };
+  };
+  scroller.onpointermove = e => {
+    if (!drag) return;
+    const dx = e.clientX - drag.x, dy = e.clientY - drag.y;
+    if (Math.abs(dx) + Math.abs(dy) > 5) dragged = true;
+    scroller.scrollLeft = drag.left - dx;
+    scroller.scrollTop = drag.top - dy;
+  };
+  scroller.onpointerup = scroller.onpointerleave = () => { drag = null; };
+  addEventListener('keydown', onKey);
+  addEventListener('resize', size);
+  document.body.appendChild(box);
+  document.body.style.overflow = 'hidden';
+  box.querySelector('.zoomClose').focus();
+}
+// Works for the product page and the quick-view pop-up, including after the
+// photo is swapped with a thumbnail.
+document.addEventListener('click', e => {
+  const img = e.target.closest && e.target.closest('#mainProductImg > img');
+  if (img) openZoom(img);
+});

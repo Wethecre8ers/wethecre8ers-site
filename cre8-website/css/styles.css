@@ -710,3 +710,21 @@
   @media (prefers-reduced-motion: reduce){
     *{transition:none !important; scroll-behavior:auto !important;}
   }
+
+/* ---- Product photo zoom ---- */
+#mainProductImg{position:relative;}
+#mainProductImg > img{cursor:zoom-in;}
+#mainProductImg:has(> img)::after{
+  content:'Tap to zoom'; position:absolute; right:10px; bottom:10px; pointer-events:none;
+  background:rgba(9,9,9,.75); border:1px solid rgba(200,149,61,.4); color:var(--ivory);
+  font-size:11px; letter-spacing:.08em; text-transform:uppercase; padding:5px 10px; border-radius:var(--radius);
+}
+@media (hover:hover){ #mainProductImg:has(> img)::after{content:'Click to zoom';} }
+.zoomOverlay{position:fixed; inset:0; z-index:300; background:rgba(0,0,0,.95);}
+.zoomScroll{width:100%; height:100%; overflow:auto; display:flex; overscroll-behavior:contain;}
+.zoomScroll img{margin:auto; flex:none; max-width:none; max-height:none; height:auto; cursor:zoom-in; -webkit-user-select:none; user-select:none;}
+.zoomOverlay.zoomed img{cursor:grab;}
+.zoomClose, .zoomToggle{position:absolute; background:rgba(9,9,9,.8); border:1px solid rgba(200,149,61,.6); color:var(--ivory); cursor:pointer;}
+.zoomClose{top:14px; right:14px; width:42px; height:42px; border-radius:50%; font-size:22px;}
+.zoomToggle{bottom:18px; left:50%; transform:translateX(-50%); padding:11px 20px; border-radius:var(--radius); font-family:var(--sans); font-size:12px; letter-spacing:.1em; text-transform:uppercase;}
+
