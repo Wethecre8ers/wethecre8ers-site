@@ -436,6 +436,22 @@ const PRODUCTS = [
       'Every pack is made to order in the USA, so your color picks are printed for you. Layer lines and slight color variation are a normal part of 3D printed pieces.'
     ],
     specs:[['In each pack','2 containers'],['Width (closed)','1.75 inches (44.5 mm)'],['Total length','2.5 inches (63.5 mm), including the hinges'],['Height','1 inch (25.4 mm)'],['Chamber','1.5 x 1.5 inches, 0.75 inch deep'],['Closure','Hinged, with a snap latch'],['Material','PLA'],['Colors','Choose a color for each container'],['Care','Hand wash in lukewarm water'],['Recommended age','8 and up']]
+  },
+  {
+    id:'estax-01', category:'Health & Fitness', name:'E-STAX Stackable Can Holder',
+    slug:'e-stax-stackable-can-holder', seoTitle:'E-STAX Stackable Holder for 16 oz Cans | WeTheCre8ers',
+    seoDesc:'A 3D printed stackable holder for two 16 oz energy drink cans, with screw-together sections that help drinks stay cool longer. Drinks not included.',
+    price:24.99, desc:'A stackable 3D printed holder that carries two 16 oz cans and helps them stay cool longer. The sections screw together. Drinks not included.',
+    icon:'cup', images:['/images/products/estax-1.jpg','/images/products/estax-2.jpg','/images/products/estax-3.jpg'], zoom:true, featured:5.5,
+    materials:['PETG'], colors:['Grey','Black','White'],
+    details:[
+      'E-STAX is a stackable holder for 16 oz cans. Its sections screw together to carry two cans, or one when you want to go smaller, and it helps your drinks stay cool longer.',
+      'The top of the upper can sticks out a little, so you can drink from it while it stays in the holder. E-STAX is made for 16 oz cans only.',
+      'With two cans it stands 12 inches tall (12.37 inches to the rim of the top can). With one can it stands 5.94 inches tall (6.32 inches to the can rim). It is 3.24 inches wide, narrowing to 2.62 inches at the top.',
+      'Choose grey, black, or white. For other color options, email support@wethecre8ers.com before you order. Our photos show grey. Drinks are not included.',
+      'Made to order in the USA from PETG. Wash by hand in lukewarm water and do not put it in the dishwasher. Layer lines and slight color variation are a normal part of 3D printed pieces.'
+    ],
+    specs:[['Fits','16 oz cans only'],['Holds','2 cans, or 1 in single-can mode'],['Height, 2 cans','12 in (12.37 in to the can rim)'],['Height, 1 can','5.94 in (6.32 in to the can rim)'],['Width','3.24 in, narrowing to 2.62 in at the top'],['Assembly','Sections screw together'],['Material','PETG'],['Drinks','Not included']]
   }
 ];
 

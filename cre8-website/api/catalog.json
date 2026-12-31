@@ -28,5 +28,6 @@
   { "id": "christmascookiecutters-01", "name": "Christmas Cookie Cutters", "price": 9.99 },
   { "id": "christmasimprintcutters-01", "name": "Christmas Imprintable Cookie Cutters", "price": 19.99 },
   { "id": "proteincup-01", "name": "Protein Cup", "price": 9.99 },
-  { "id": "vitamincontainer-01", "name": "Vitamin Container (2-Pack)", "price": 9.99 }
+  { "id": "vitamincontainer-01", "name": "Vitamin Container (2-Pack)", "price": 9.99 },
+  { "id": "estax-01", "name": "E-STAX Stackable Can Holder", "price": 24.99 }
 ]

@@ -314,6 +314,18 @@
       <image:loc>https://www.wethecre8ers.com/images/products/vitamincontainer-3.jpg</image:loc>
       <image:title>Vitamin Container (2-Pack)</image:title>
     </image:image>
+    <image:image>
+      <image:loc>https://www.wethecre8ers.com/images/products/estax-1.jpg</image:loc>
+      <image:title>E-STAX Stackable Can Holder</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.wethecre8ers.com/images/products/estax-2.jpg</image:loc>
+      <image:title>E-STAX Stackable Can Holder</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.wethecre8ers.com/images/products/estax-3.jpg</image:loc>
+      <image:title>E-STAX Stackable Can Holder</image:title>
+    </image:image>
   </url>
   <url>
     <loc>https://www.wethecre8ers.com/shop-christmas.html</loc>
@@ -485,6 +497,18 @@
     <image:image>
       <image:loc>https://www.wethecre8ers.com/images/products/vitamincontainer-3.jpg</image:loc>
       <image:title>Vitamin Container (2-Pack)</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.wethecre8ers.com/images/products/estax-1.jpg</image:loc>
+      <image:title>E-STAX Stackable Can Holder</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.wethecre8ers.com/images/products/estax-2.jpg</image:loc>
+      <image:title>E-STAX Stackable Can Holder</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.wethecre8ers.com/images/products/estax-3.jpg</image:loc>
+      <image:title>E-STAX Stackable Can Holder</image:title>
     </image:image>
   </url>
   <url>
@@ -1196,6 +1220,23 @@
     <image:image>
       <image:loc>https://www.wethecre8ers.com/images/products/vitamincontainer-3.jpg</image:loc>
       <image:title>Vitamin Container (2-Pack)</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://www.wethecre8ers.com/products/e-stax-stackable-can-holder.html</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <image:image>
+      <image:loc>https://www.wethecre8ers.com/images/products/estax-1.jpg</image:loc>
+      <image:title>E-STAX Stackable Can Holder</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.wethecre8ers.com/images/products/estax-2.jpg</image:loc>
+      <image:title>E-STAX Stackable Can Holder</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.wethecre8ers.com/images/products/estax-3.jpg</image:loc>
+      <image:title>E-STAX Stackable Can Holder</image:title>
     </image:image>
   </url>
   <url>
