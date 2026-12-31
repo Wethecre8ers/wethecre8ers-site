@@ -96,6 +96,13 @@ def thumbs_html(p):
     return '\n          <div class="ppThumbs" id="galleryThumbs">' + "".join(buttons) + "</div>"
 
 
+def price_label(p):
+    """Price as listed: 'From $X' when there is more than one price."""
+    if p.get("sizes"):
+        return "From " + money(min(s["price"] for s in p["sizes"]))
+    return ("From " if len(p.get("materials", [])) > 1 else "") + money(p["price"])
+
+
 def made_block(p):
     pol = cd.POLICY
     returns = ("Personalized items are final sale unless they arrive damaged or incorrect."
@@ -135,13 +142,12 @@ def related_html(p, products, categories):
         return ""
     cards = []
     for r in rel:
-        prefix = "From " if len(r.get("materials", [])) > 1 else ""
         ph = cd.photos(r)[0]
         cards.append(
             f'        <a class="featuredCard" href="{cd.product_path(r)}">'
             f'<span class="fThumb"><img src="{esc(ph)}" alt="{esc(r["name"])}" loading="lazy"></span>'
             f'<span class="fBody"><span class="fName">{esc(r["name"])}</span>'
-            f'<span class="price">{prefix}{money(r["price"])}</span></span></a>'
+            f'<span class="price">{price_label(r)}</span></span></a>'
         )
     return (
         '    <div class="ppRelated">\n'
@@ -175,6 +181,9 @@ def product_jsonld(p, categories):
             "hasMerchantReturnPolicy": cd.merchant_return_policy(p),
         },
     }
+    if p.get("sizes"):  # one offer per size, each with its own price
+        data["offers"] = [{**data["offers"], "name": s["label"], "price": f"{s['price']:.2f}"}
+                          for s in p["sizes"]]
     return json.dumps(data, indent=2, ensure_ascii=False).replace("</", "<\\/")
 
 
@@ -203,7 +212,7 @@ def render_product_page(p, products, categories):
         "CAT_HREF": cat_href(categories, p["category"]),
         "CATEGORY": esc(p["category"]),
         "NAME": esc(p["name"]),
-        "PRICE": money(p["price"]),
+        "PRICE": price_label(p) if p.get("sizes") else money(p["price"]),
         "DESC": esc(p["desc"]),
         "ID": esc(p["id"]),
         "MAIN_IMAGE": main_image_html(p),
@@ -437,7 +446,7 @@ def main():
             sys.exit(1)
         n_pages = sum(1 for p in outputs if p.endswith(".html"))
         print(f"OK: {len(products)} product pages, {len(categories) + 1} noscript lists, footer links on {n_pages} pages, sitemap.xml are current;")
-        print("    products.js matches api/catalog.json (id, name, price, frameAddon, needsPhoto)")
+        print("    products.js matches api/catalog.json (id, name, price, sizes, frameAddon, needsPhoto)")
         return
 
     print(f"Catalog OK: {len(products)} products; products.js matches api/catalog.json")

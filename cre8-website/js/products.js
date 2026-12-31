@@ -206,43 +206,57 @@ const PRODUCTS = [
     id:'anyway-mother-teresa-01', category:'Inspirational Signs & Light Boards', name:'Anyway - Mother Teresa',
     slug:'anyway-mother-teresa', seoTitle:'Mother Teresa Anyway Lighted Sign | WeTheCre8ers',
     seoDesc:'A backlit light board engraved with the "Anyway" poem attributed to Mother Teresa. A clean frosted panel when off, a warm glow when lit. Ships ready to display.',
-    price:39.99, desc:'A backlit light board engraved with the "Anyway" poem attributed to Mother Teresa — the words glow warmly when lit and read as a clean frosted panel when off. Ships ready to display. Want a different quote or saying? Contact us for a custom quote.',
+    price:39.99, sizes:[{label:'4.5 x 6.5 in', price:29.99}, {label:'6 x 9 in', price:39.99}], desc:'A backlit light board engraved with the "Anyway" poem attributed to Mother Teresa — the words glow warmly when lit and read as a clean frosted panel when off. Ships ready to display. Want a different quote or saying? Contact us for a custom quote.',
     icon:'sign', images:['/images/products/anyway-mother-teresa-1.jpg','/images/products/anyway-mother-teresa-2.jpg','/images/products/anyway-mother-teresa-3.jpg'], asIs:true, materials:[], colors:[], featured:3,
     details:[
-      'This backlit light board is 6 inches wide and 9 inches tall and is 1.37 inches deep in its black frame, which is included. It is engraved with the "Anyway" poem attributed to Mother Teresa. The poem is set in rows, with a bold line ending in "anyway" after each stanza, and a credit line at the bottom reads "Mother Teresa."',
+      'This backlit light board comes in two sizes, 4.5 x 6.5 inches or 6 x 9 inches (width by height), and is 1.37 inches deep in its black frame, which is included. It is engraved with the "Anyway" poem attributed to Mother Teresa. The poem is set in rows, with a bold line ending in "anyway" after each stanza, and a credit line at the bottom reads "Mother Teresa."',
       'Unlit, the panel reads as a clean frosted panel with engraved lettering, as shown in our second photo. Lit, the words glow warmly, as shown in our first photo. It stands on a desk, plugs into a USB outlet for power, and ships ready to display.',
       'Want a different quote or saying? Contact us for a custom quote on our [Contact page](/contact.html).',
       'The light board is printed in PLA. Every light board is made to order in the USA.'
     ],
-    specs:[['Size','6 inches wide, 9 inches tall'],['Depth','1.37 inches, in the frame'],['Frame','Black, included'],['Display','Stands on a desk'],['Power','Plugs into a USB outlet'],['Material','PLA']]
+    specs:[['Size','4.5 x 6.5 in or 6 x 9 in (width x height)'],['Depth','1.37 inches, in the frame'],['Frame','Black, included'],['Display','Stands on a desk'],['Power','Plugs into a USB outlet'],['Material','PLA']]
   },
   {
     id:'mjquote-01', category:'Inspirational Signs & Light Boards', name:'Michael Jordan Lighted Quote',
     slug:'michael-jordan-lighted-quote', seoTitle:'Michael Jordan Lighted Quote Sign | WeTheCre8ers',
     seoDesc:'A backlit sign featuring Michael Jordan\'s "I\'ve missed more than 9000 shots" quote: bold when lit, a clean frosted panel when off. Ships ready to display.',
-    price:39.99, desc:'A backlit motivational light board featuring Michael Jordan\'s "I\'ve missed more than 9000 shots" quote — bold when lit, a clean frosted panel when off. Ships ready to display. Want a different quote or saying? Contact us for a custom quote.',
+    price:39.99, sizes:[{label:'4.5 x 6.5 in', price:29.99}, {label:'6 x 8 in', price:39.99}], desc:'A backlit motivational light board featuring Michael Jordan\'s "I\'ve missed more than 9000 shots" quote — bold when lit, a clean frosted panel when off. Ships ready to display. Want a different quote or saying? Contact us for a custom quote.',
     icon:'sign', images:['/images/products/mjquote-1.jpg','/images/products/mjquote-2.jpg','/images/products/mjquote-3.jpg'], asIs:true, materials:[], colors:[], featured:2,
     details:[
-      'This backlit light board measures 8 inches tall and 6 inches wide and is 1.37 inches deep in its black frame, which is included. It features Michael Jordan\'s "I\'ve missed more than 9000 shots" quote. The quote is about learning from failure, and the panel pairs it with an image of a basketball player in a red jersey going up for a shot.',
+      'This backlit light board comes in two sizes, 4.5 x 6.5 inches or 6 x 8 inches (width by height), and is 1.37 inches deep in its black frame, which is included. It features Michael Jordan\'s "I\'ve missed more than 9000 shots" quote. The quote is about learning from failure, and the panel pairs it with an image of a basketball player in a red jersey going up for a shot.',
       'Unlit, the panel reads as a pale engraved panel, as shown in our second photo. Lit, the quote and image glow in full color, as shown in our first photo. It stands on a desk, plugs into a USB outlet for power, and ships ready to display.',
       'Want a different quote or saying? Contact us for a custom quote on our [Contact page](/contact.html).',
       'The light board is printed in PLA. Every light board is made to order in the USA.'
     ],
-    specs:[['Size','8 inches tall, 6 inches wide'],['Depth','1.37 inches, in the frame'],['Frame','Black, included'],['Display','Stands on a desk'],['Power','Plugs into a USB outlet'],['Material','PLA']]
+    specs:[['Size','4.5 x 6.5 in or 6 x 8 in (width x height)'],['Depth','1.37 inches, in the frame'],['Frame','Black, included'],['Display','Stands on a desk'],['Power','Plugs into a USB outlet'],['Material','PLA']]
   },
   {
     id:'aikmanquote-01', category:'Inspirational Signs & Light Boards', name:'Troy Aikman Lighted Quote',
     slug:'troy-aikman-lighted-quote', seoTitle:'Troy Aikman Lighted Quote Sign | WeTheCre8ers',
     seoDesc:'A backlit sign with Troy Aikman\'s "I don\'t try to please anybody. I try to win." quote: bold when lit, a clean frosted panel when off. Ships ready to display.',
-    price:39.99, desc:'A backlit motivational light board featuring Troy Aikman\'s "I don\'t try to please anybody. I try to win." quote — bold when lit, a clean frosted panel when off. Ships ready to display. Want a different quote or saying? Contact us for a custom quote.',
+    price:39.99, sizes:[{label:'6.5 x 4.5 in', price:29.99}, {label:'8 x 6 in', price:39.99}], desc:'A backlit motivational light board featuring Troy Aikman\'s "I don\'t try to please anybody. I try to win." quote — bold when lit, a clean frosted panel when off. Ships ready to display. Want a different quote or saying? Contact us for a custom quote.',
     icon:'sign', images:['/images/products/aikmanquote-1.jpg','/images/products/aikmanquote-2.jpg','/images/products/aikmanquote-3.jpg'], asIs:true, materials:[], colors:[], featured:4,
     details:[
-      'This backlit light board is 8 inches wide and 6 inches tall and is 1.37 inches deep in its black frame, which is included. It features Troy Aikman\'s quote "I don\'t try to please anybody. I try to win." The panel shows a football player seen from behind, looking out at a stadium, and a line on the left reads "Same effort, a higher standard, every day."',
+      'This backlit light board comes in two sizes, 6.5 x 4.5 inches or 8 x 6 inches (width by height), and is 1.37 inches deep in its black frame, which is included. It features Troy Aikman\'s quote "I don\'t try to please anybody. I try to win." The panel shows a football player seen from behind, looking out at a stadium, and a line on the left reads "Same effort, a higher standard, every day."',
       'Unlit, the panel reads as a pale engraved panel, as shown in our second photo. Lit, the quote and image glow in full color, as shown in our first photo. It stands on a desk, plugs into a USB outlet for power, and ships ready to display.',
       'Want a different quote or saying? Contact us for a custom quote on our [Contact page](/contact.html).',
       'The light board is printed in PLA. Every light board is made to order in the USA.'
     ],
-    specs:[['Size','8 inches wide, 6 inches tall'],['Depth','1.37 inches, in the frame'],['Frame','Black, included'],['Display','Stands on a desk'],['Power','Plugs into a USB outlet'],['Material','PLA']]
+    specs:[['Size','6.5 x 4.5 in or 8 x 6 in (width x height)'],['Depth','1.37 inches, in the frame'],['Frame','Black, included'],['Display','Stands on a desk'],['Power','Plugs into a USB outlet'],['Material','PLA']]
+  },
+  {
+    id:'lionsheep-01', category:'Inspirational Signs & Light Boards', name:'Lion vs. Sheep',
+    slug:'lion-vs-sheep', seoTitle:'Lion vs. Sheep Lighted Quote Sign | WeTheCre8ers',
+    seoDesc:'A backlit sign reading "A lion does not concern himself with the opinions of sheep." Bold when lit, a pale engraved panel when off. Two sizes.',
+    price:39.99, sizes:[{label:'4.5 x 6.5 in', price:29.99}, {label:'6 x 8 in', price:39.99}], desc:'A backlit motivational light board reading "A lion does not concern himself with the opinions of sheep." Bold when lit. Ships ready to display. Want a different quote or saying? Contact us for a custom quote.',
+    icon:'sign', images:['/images/products/lionsheep-1.jpg','/images/products/lionsheep-2.jpg'], asIs:true, materials:[], colors:[], featured:4.5,
+    details:[
+      'This backlit light board comes in two sizes, 4.5 x 6.5 inches or 6 x 8 inches (width by height), and is 1.37 inches deep in its black frame, which is included. It pairs a lion with the words "A lion does not concern himself with the opinions of sheep."',
+      'Unlit, the panel reads as a pale engraved panel, as shown in our second photo. Lit, the lion and words glow in full color, as shown in our first photo. It stands on a desk, plugs into a USB outlet for power, and ships ready to display.',
+      'Want a different quote or saying? Contact us for a custom quote on our [Contact page](/contact.html).',
+      'The light board is printed in PLA. Every light board is made to order in the USA.'
+    ],
+    specs:[['Size','4.5 x 6.5 in or 6 x 8 in (width x height)'],['Depth','1.37 inches, in the frame'],['Frame','Black, included'],['Display','Stands on a desk'],['Power','Plugs into a USB outlet'],['Material','PLA']]
   },
   {
     id:'nobodycares-01', category:'Inspirational Signs & Light Boards', name:'Nobody Cares',
@@ -489,16 +503,27 @@ function primaryPhoto(p){
   if (!p.images || !p.images.length) return null;
   return p.images.find(s => !isVideoSrc(s)) || p.images[0];
 }
-// Price of one cart line: base price plus the optional frame add-on.
+// Signs sold in two sizes list them in `sizes`, smallest first. `price` is what
+// a line with no size recorded costs (carts saved before sizes existed).
+function sizeFor(p, label){
+  if (!p.sizes) return null;
+  return p.sizes.find(s => s.label === label) || p.sizes.find(s => s.price === p.price);
+}
+// The price shown before a size is chosen.
+function startPrice(p){ return p.sizes ? p.sizes[0].price : p.price; }
+// Price of one cart line: price for its size plus the optional frame add-on.
 // A cart item's `frame` is '' (no frame) or the chosen frame color.
 function linePrice(c){
   const p = PRODUCTS.find(x => x.id === c.productId);
   if (!p) return 0;
-  return p.price + (c.frame && p.frameAddon ? p.frameAddon : 0);
+  const size = sizeFor(p, c.size);
+  return (size ? size.price : p.price) + (c.frame && p.frameAddon ? p.frameAddon : 0);
 }
 // Human-readable option summary for a cart line (drawer + checkout).
 function optSummary(c){
   const parts = [];
+  const p = PRODUCTS.find(x => x.id === c.productId);
+  if (p && p.sizes) parts.push(sizeFor(p, c.size).label);
   if (c.material && c.material !== 'As-is') parts.push(c.material);
   if (c.color && c.color !== 'As-is') parts.push(c.color);
   if (c.frame) parts.push(`${c.frame} frame`);
@@ -549,14 +574,14 @@ function productCardHTML(p){
         <h3>${productLinkHTML(p, p.name)}</h3>
         <p class="desc">${p.desc}</p>
         <div class="metaRow">
-          <span class="price">${money(p.price)}</span>
+          <span class="price">${p.sizes ? 'From ' : ''}${money(startPrice(p))}</span>
           <span class="fromTag">${(p.materials.length>1 || p.frameAddon)?'From':''}</span>
         </div>
         <div class="actions">
           ${p.slug
             ? productLinkHTML(p, 'Details', 'miniBtn')
             : `<button class="miniBtn" onclick="openProduct('${p.id}')">Details</button>`}
-          <button class="miniBtn solid" onclick="quickAdd('${p.id}')">Add to Cart</button>
+          <button class="miniBtn solid" onclick="quickAdd('${p.id}')">${p.sizes ? 'Choose Size' : 'Add to Cart'}</button>
         </div>
       </div>
     </div>
@@ -658,7 +683,7 @@ function featuredCardHTML(p){
       <span class="fThumb">${primaryPhoto(p) ? `<img src="${primaryPhoto(p)}" alt="${p.name}">` : ICONS[p.icon]}</span>
       <span class="fBody">
         <span class="fName">${p.name}</span>
-        <span class="price">${p.materials.length > 1 ? 'From ' : ''}${money(p.price)}</span>
+        <span class="price">${p.materials.length > 1 || p.sizes ? 'From ' : ''}${money(startPrice(p))}</span>
       </span>`;
   if (p.slug) {
     return `<a class="featuredCard" href="/products/${p.slug}.html" onclick="return productLinkClick(event,'${p.id}')" aria-label="${p.name}">${inner}
@@ -711,6 +736,7 @@ function updateFeaturedNav(){
 
 function quickAdd(id){
   const p = PRODUCTS.find(x=>x.id===id);
+  if (p.sizes) { openProduct(id); return; } // the buyer picks a size first
   const material = p.asIs ? 'As-is' : p.materials[0];
   let color;
   if (p.wordColors) {
@@ -768,6 +794,14 @@ function productPurchaseHTML(p){
       </select>
     </div>
   ` : '';
+  const sizeHtml = p.sizes ? `
+    <div class="optGroup">
+      <label>Size</label>
+      <select id="sizeChoice" onchange="onSizeChange('${p.id}')" style="${selStyle}">
+        ${p.sizes.map(s=>`<option value="${s.label}">${s.label} — ${money(s.price)}</option>`).join('')}
+      </select>
+    </div>
+  ` : '';
   const frameHtml = p.frameAddon ? `
     <div class="optGroup">
       <label>Frame</label>
@@ -787,6 +821,7 @@ function productPurchaseHTML(p){
     ? ''
     : `<div class="noteBox" style="margin-top:0;margin-bottom:20px;">This piece ships exactly as shown, with no material or color options.</div>`;
   const optionsHtml = p.asIs ? `
+    ${sizeHtml}
     ${wordColorHtml}
     ${frameHtml}
     ${madeToOrderNote || noOptionsNote}
@@ -804,7 +839,7 @@ function productPurchaseHTML(p){
   `;
   return `
         ${optionsHtml}
-        <button class="btn btn-gold btn-block" id="pmAddBtn" onclick="addFromModal('${p.id}')">Add to Cart — ${money(p.price)}</button>
+        <button class="btn btn-gold btn-block" id="pmAddBtn" onclick="addFromModal('${p.id}')">Add to Cart — ${money(startPrice(p))}</button>
         ${p.asIs ? '' : '<div class="noteBox">Layer lines and slight color variation are part of how this piece is made. We\'ll flag anything unusual before it ships.</div>'}
   `;
 }
@@ -817,6 +852,17 @@ function renderProductPage(){
   const p = PRODUCTS.find(x => x.id === el.dataset.productId);
   if (!p) return;
   el.innerHTML = productPurchaseHTML(p);
+  // The static page says "From $X"; show the price of the selected size instead.
+  if (p.sizes) onSizeChange(p.id);
+}
+// Size selector: updates the displayed price and Add-to-Cart button.
+function onSizeChange(id){
+  const p = PRODUCTS.find(x=>x.id===id);
+  const price = sizeFor(p, document.getElementById('sizeChoice').value).price;
+  const priceEl = document.getElementById('pmPrice');
+  const btn = document.getElementById('pmAddBtn');
+  if (priceEl) priceEl.textContent = money(price);
+  if (btn) btn.textContent = `Add to Cart — ${money(price)}`;
 }
 
 function openProduct(id){
@@ -841,7 +887,7 @@ function openProduct(id){
       <div class="pmBody">
         <span class="eyebrow">${p.category}</span>
         <h3>${p.name}</h3>
-        <span class="price" id="pmPrice">${money(p.price)}</span>
+        <span class="price" id="pmPrice">${money(startPrice(p))}</span>
         <p class="desc">${p.desc}</p>
         ${productPurchaseHTML(p)}
         ${p.slug ? `<a class="pmFull" href="/products/${p.slug}.html">View full page &rarr;</a>` : ''}
@@ -895,7 +941,8 @@ function addFromModal(id){
     const fc = document.getElementById('frameChoice');
     if (fc && fc.value === 'yes') frame = document.getElementById('frameColorChoice').value;
   }
-  addToCart(id, 1, mat, col, frame);
+  const size = p.sizes ? document.getElementById('sizeChoice').value : '';
+  addToCart(id, 1, mat, col, frame, size);
   closeModal('productModalOverlay');
   showToast(`${p.name} added to cart`);
 }

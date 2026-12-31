@@ -303,6 +303,8 @@ def check_against_catalog(products):
             problems.append(f"{pid}: name differs (products.js '{p['name']}' vs catalog.json '{c.get('name')}')")
         if c.get("price") != p["price"]:
             problems.append(f"{pid}: price differs (products.js {p['price']} vs catalog.json {c.get('price')})")
+        if (c.get("sizes") or []) != (p.get("sizes") or []):
+            problems.append(f"{pid}: sizes differ (products.js {p.get('sizes')} vs catalog.json {c.get('sizes')})")
         if (c.get("frameAddon") or 0) != (p.get("frameAddon") or 0):
             problems.append(f"{pid}: frameAddon differs (products.js {p.get('frameAddon')} vs catalog.json {c.get('frameAddon')})")
         if bool(c.get("needsPhoto")) != bool(p.get("needsPhoto")):

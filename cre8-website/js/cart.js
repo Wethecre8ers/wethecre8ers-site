@@ -19,7 +19,8 @@ function loadCart(){
         qty: Math.max(1, parseInt(c.qty, 10) || 1),
         material: String(c.material == null ? '' : c.material),
         color: String(c.color == null ? '' : c.color),
-        frame: String(c.frame == null ? '' : c.frame)
+        frame: String(c.frame == null ? '' : c.frame),
+        size: sizeFor(PRODUCTS.find(p => p.id === c.productId), c.size)?.label || ''
       }));
   } catch (_) {
     return [];
@@ -37,7 +38,7 @@ let cart = loadCart(); // {productId, qty, material, color}
 // One cart line in the shape GA4 expects.
 function gaItem(c, qty){
   const p = PRODUCTS.find(x=>x.id===c.productId);
-  const variant = [c.material, c.color, c.frame ? `${c.frame} frame` : '']
+  const variant = [c.size, c.material, c.color, c.frame ? `${c.frame} frame` : '']
     .filter(v => v && v !== 'As-is').join(' / ');
   return {
     item_id: c.productId, item_name: p.name, item_category: p.category,
@@ -53,13 +54,14 @@ function gaTrack(event, buildParams){
   } catch (_) {}
 }
 
-function addToCart(id, qty, material, color, frame){
+function addToCart(id, qty, material, color, frame, size){
   frame = frame || '';
-  const existing = cart.find(c => c.productId===id && c.material===material && c.color===color && (c.frame||'')===frame);
-  if(existing){ existing.qty += qty; } else { cart.push({productId:id, qty, material, color, frame}); }
+  size = size || '';
+  const existing = cart.find(c => c.productId===id && c.material===material && c.color===color && (c.frame||'')===frame && (c.size||'')===size);
+  if(existing){ existing.qty += qty; } else { cart.push({productId:id, qty, material, color, frame, size}); }
   updateCartUI();
   gaTrack('add_to_cart', () => {
-    const item = gaItem({ productId:id, material, color, frame }, qty);
+    const item = gaItem({ productId:id, material, color, frame, size }, qty);
     return { currency: 'USD', value: Number((item.price * qty).toFixed(2)), items: [item] };
   });
 }

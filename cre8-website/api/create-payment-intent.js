@@ -53,7 +53,16 @@ module.exports = async (req, res) => {
       }
       // Optional per-item frame add-on (e.g. "Nobody Cares" sign).
       const frameCents = (item.frame && product.frameAddon) ? Math.round(product.frameAddon * 100) : 0;
-      const lineAmount = (Math.round(product.price * 100) + frameCents) * qty;
+      // Signs sold in two sizes are priced by size from the catalog. A line with
+      // no size (saved before sizes existed) gets the listed price.
+      let unitPrice = product.price;
+      if (product.sizes) {
+        const size = product.sizes.find(s => item.size ? s.label === item.size : s.price === product.price);
+        if (!size) return res.status(400).json({ error: `Unknown size for ${item.productId}` });
+        item.size = size.label; // so the order email always names the size
+        unitPrice = size.price;
+      }
+      const lineAmount = (Math.round(unitPrice * 100) + frameCents) * qty;
       subtotal += lineAmount;
       if (product.needsPhoto) needsPhotoNames.push(product.name);
       taxLineItems.push({

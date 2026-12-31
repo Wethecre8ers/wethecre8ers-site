@@ -105,6 +105,7 @@ async function sendOrderEmail(paymentIntent) {
   const itemsHtml = items.length
     ? items.map(i => {
         const opts = [];
+        if (i.size) opts.push(i.size);
         if (i.material && i.material !== 'As-is') opts.push(i.material);
         if (i.color && i.color !== 'As-is') opts.push(i.color);
         if (i.frame) opts.push(`${i.frame} frame (+$8.99)`);
