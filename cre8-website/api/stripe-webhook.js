@@ -43,6 +43,8 @@ module.exports = async (req, res) => {
 
   if (event.type === 'payment_intent.succeeded') {
     const pi = event.data.object;
+    // Elev8 Defense shares this Stripe account and emails its own orders.
+    if (pi.metadata?.store === 'elev8-defense') return res.status(200).json({ received: true });
     try {
       await sendOrderEmail(pi);
     } catch (err) {
